@@ -239,8 +239,8 @@ body { font-family: 'Inter', sans-serif; background: var(--bg); color: var(--tex
     "downloadUrl": "https://apps.apple.com/us/app/zerog-remote-for-antigravity/id6763589468",
     "image": "https://zerog-ai.com/assets/og-image.png",
     "offers": [
-      { "@type": "Offer", "name": "Free", "price": "0", "priceCurrency": "USD", "description": "Full access, ad-supported. 1 paired device." },
-      { "@type": "Offer", "name": "Pro", "price": "12.99", "priceCurrency": "USD", "description": "No ads, unlimited devices, priority relay & support." }
+      { "@type": "Offer", "name": "Free", "price": "0", "priceCurrency": "USD", "description": "Ad-supported." },
+      { "@type": "Offer", "name": "Pro", "price": "3.99", "priceCurrency": "USD", "description": "No ads, unlimited paired devices." }
     ],
     "publisher": { "@type": "Organization", "name": "ZeroG" }
   }
@@ -267,12 +267,12 @@ body { font-family: 'Inter', sans-serif; background: var(--bg); color: var(--tex
     "@context": "https://schema.org",
     "@type": "FAQPage",
     "mainEntity": [
-      {"@type":"Question","name":"Do I need Antigravity to use ZeroG?","acceptedAnswer":{"@type":"Answer","text":"Yes. ZeroG is the mobile companion for the Antigravity AI IDE — it connects directly to your running Antigravity session. Antigravity is desktop-only, and ZeroG is the way to use it from your phone."}},
-      {"@type":"Question","name":"Is my data private?","acceptedAnswer":{"@type":"Answer","text":"Your AI model and your code stay on your own machine. ZeroG runs nothing on our servers except the encrypted relay that passes messages between your phone and your PC. Your code is never stored or processed on a third-party AI service."}},
+      {"@type":"Question","name":"Do I need Antigravity to use ZeroG?","acceptedAnswer":{"@type":"Answer","text":"Yes. ZeroG is the companion app for the Antigravity IDE: it connects to your running Antigravity session on your computer. ZeroG is the iPhone app for it."}},
+      {"@type":"Question","name":"How does my phone connect to my computer?","acceptedAnswer":{"@type":"Answer","text":"Your phone and your computer connect through ZeroG's relay over HTTPS. Antigravity runs on your computer."}},
       {"@type":"Question","name":"How do I connect ZeroG to Antigravity?","acceptedAnswer":{"@type":"Answer","text":"Install the \"ZeroG Mobile Bridge\" extension in Google Antigravity on your computer, then install the \"ZeroG: Remote for Antigravity\" app on your iPhone (iOS 15.1 or newer). On your computer, press Ctrl+Shift+P (Cmd+Shift+P on Mac), run \"ZeroG: Generate Secure Connection\", press Enter, click Generate Secure Connection, and scan the QR code with the app. Full steps are on the Connect page: https://zerog-ai.com/connect. Questions? hello@zerog-ai.com"}},
       {"@type":"Question","name":"Does ZeroG work over cellular / 5G?","acceptedAnswer":{"@type":"Answer","text":"Yes. As long as your computer is on with Antigravity running, you can connect from anywhere on Wi-Fi or cellular."}},
-      {"@type":"Question","name":"Which phones are supported?","acceptedAnswer":{"@type":"Answer","text":"iOS is available now on the App Store. Android is coming soon."}},
-      {"@type":"Question","name":"How much does ZeroG cost?","acceptedAnswer":{"@type":"Answer","text":"ZeroG is free forever with ads (1 paired device). ZeroG Pro is $12.99/month — and your first month is just $8.99 with the introductory offer — for no ads, unlimited devices, and priority relay and support."}}
+      {"@type":"Question","name":"Which phones are supported?","acceptedAnswer":{"@type":"Answer","text":"ZeroG works on iPhone today."}},
+      {"@type":"Question","name":"How much does ZeroG cost?","acceptedAnswer":{"@type":"Answer","text":"ZeroG is free with ads on one paired device. ZeroG Pro is $3.99 per month and removes ads and adds unlimited paired devices."}}
     ]
   }
   </script>
@@ -310,7 +310,7 @@ body { font-family: 'Inter', sans-serif; background: var(--bg); color: var(--tex
         <span class="badge-dot"></span>
         Built exclusively for Antigravity
       </div>
-      <a class="announce" href="/approve-ai-agent-actions-remotely" data-track="Announce bar — approvals 3.4.1">
+      <a class="announce" href="/approve-ai-agent-actions-remotely" data-track="Announce bar — approvals">
         <b>📣 NEW — one-tap approvals from your phone.</b> When your agent asks <b>“Allow?”</b>, tap Approve from anywhere. <span class="announce-cta">How it works →</span>
       </a>
       <h1 class="hero-title">
@@ -318,16 +318,16 @@ body { font-family: 'Inter', sans-serif; background: var(--bg); color: var(--tex
         <span class="gradient-text">in your pocket</span>
       </h1>
       <p class="hero-sub">
-        Antigravity is desktop-only — so ZeroG is the one way to take it mobile.
+        Antigravity runs on your computer. ZeroG is the companion app that puts it on your iPhone.
         Fire off commands, watch the terminal stream live, and get real-time AI
         responses on your phone, from anywhere in the world.
       </p>
       <div class="hero-actions">
-        <a href="https://open-vsx.org/extension/zerog-ai/zerog-vscode-bridge" target="_blank" rel="noopener" class="btn-primary" id="hero-download-btn" data-track="Add to Antigravity — Open VSX download">
+        <a href="/connect" class="btn-primary" id="hero-download-btn" data-track="Add to Antigravity — Open VSX download">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
-          Download for PC &amp; Mac
+          Get the extension
         </a>
-        <a href="/connect" class="btn-outline">Set up in 2 minutes</a>
+        <a href="/connect" class="btn-outline">How to connect</a>
         <a href="#how" class="btn-secondary">See how it works →</a>
       </div>
       <div class="hero-stores">
@@ -335,7 +335,7 @@ body { font-family: 'Inter', sans-serif; background: var(--bg); color: var(--tex
         <a href="https://apps.apple.com/us/app/zerog-remote-for-antigravity/id6763589468" target="_blank" rel="noopener" aria-label="Download on the App Store">
           <img src="/assets/app-store-badge.svg" alt="Download on the App Store" class="appstore-badge" width="156" height="52">
         </a>
-        <span class="store-badge muted">Android later</span>
+        <span class="store-badge muted">iPhone today</span>
       </div>
     </div>
 
@@ -351,7 +351,7 @@ body { font-family: 'Inter', sans-serif; background: var(--bg); color: var(--tex
   <section class="section" id="watch" style="padding-top:0">
     <div class="container" style="text-align:center;max-width:880px">
       <div class="section-label">SEE IT IN ACTION</div>
-      <h2 class="section-title" style="margin-bottom:28px">From install to first approval — in under 3 minutes</h2>
+      <h2 class="section-title" style="margin-bottom:28px">From install to first approval</h2>
       <div style="position:relative;border-radius:20px;overflow:hidden;border:1px solid rgba(255,255,255,0.1);box-shadow:0 30px 80px rgba(0,0,0,0.5);max-width:560px;margin:0 auto">
         <video
           data-track="tutorial-video"
@@ -384,7 +384,7 @@ body { font-family: 'Inter', sans-serif; background: var(--bg); color: var(--tex
   <section class="section" id="how">
     <div class="container">
       <div class="section-label">HOW IT WORKS</div>
-      <h2 class="section-title">Paired in under a minute</h2>
+      <h2 class="section-title">Paired in a few steps</h2>
       <div class="steps">
         <div class="step">
           <div class="step-num">01</div>
@@ -397,7 +397,7 @@ body { font-family: 'Inter', sans-serif; background: var(--bg); color: var(--tex
           <div class="step-num">02</div>
           <div class="step-icon">📱</div>
           <h3>Scan the QR code</h3>
-          <p>Open ZeroG on your phone and scan the secure pairing code your PC displays. Your phone and desktop are now linked.</p>
+          <p>Open the ZeroG app on your iPhone and scan the QR code on your computer screen. Your phone and desktop are now linked.</p>
         </div>
         <div class="step-arrow">→</div>
         <div class="step">
@@ -466,8 +466,8 @@ body { font-family: 'Inter', sans-serif; background: var(--bg); color: var(--tex
         </div>
         <div class="feature-card">
           <div class="feature-icon">🔒</div>
-          <h3>Private by design</h3>
-          <p>Your AI model and your code stay on your own machine. ZeroG runs nothing on our servers but the encrypted relay that links your phone to your PC.</p>
+          <h3>Connects through a relay</h3>
+          <p>Your phone and your computer connect through ZeroG's relay over HTTPS. Antigravity runs on your computer.</p>
         </div>
         <div class="feature-card">
           <div class="feature-icon">🌐</div>
@@ -498,35 +498,28 @@ body { font-family: 'Inter', sans-serif; background: var(--bg); color: var(--tex
 
         <div class="price-card">
           <div class="price-name">Free</div>
-          <div class="price-amount">$0<span>/forever</span></div>
-          <p class="price-desc">Full access, supported by ads.</p>
+          <div class="price-amount">$0</div>
+          <p class="price-desc">Supported by ads.</p>
           <ul class="price-feats">
-            <li>Chat &amp; live terminal</li>
-            <li>Real-time relay</li>
-            <li>1 paired device</li>
-            <li>Shows an ad every 10 messages</li>
-            <li>Community support</li>
+            <li>Chat with your agent</li>
+            <li>Supported by ads</li>
           </ul>
           <a href="https://apps.apple.com/us/app/zerog-remote-for-antigravity/id6763589468" target="_blank" rel="noopener" class="btn-outline btn-block">Download free</a>
         </div>
 
         <div class="price-card featured">
-          <div class="price-badge">Intro offer</div>
           <div class="price-name">Pro</div>
-          <div class="price-amount">$8.99<span>/first month</span></div>
-          <p class="price-desc" style="color:var(--accent);font-weight:700">then $12.99/month — introductory pricing</p>
+          <div class="price-amount">$3.99<span>/month</span></div>
           <p class="price-desc">For developers who live in Antigravity.</p>
           <ul class="price-feats">
-            <li>No ads, ever</li>
-            <li>Unlimited devices</li>
-            <li>Priority relay &amp; speed</li>
-            <li>Priority support</li>
+            <li>No ads</li>
+            <li>Unlimited paired devices</li>
           </ul>
           <a href="https://apps.apple.com/us/app/zerog-remote-for-antigravity/id6763589468" target="_blank" rel="noopener" class="btn-primary btn-block">Get Pro in the app</a>
         </div>
 
       </div>
-      <p class="pricing-note">Subscribe inside the app. Cancel anytime in your Apple ID settings.</p>
+      <p class="pricing-note">ZeroG Pro is $3.99 per month in the US and renews automatically until you cancel in your Apple ID settings. The App Store shows the price for your country at purchase. Taxes may apply.</p>
     </div>
   </section>
 
@@ -542,12 +535,12 @@ body { font-family: 'Inter', sans-serif; background: var(--bg); color: var(--tex
           <a href="https://apps.apple.com/us/app/zerog-remote-for-antigravity/id6763589468" target="_blank" rel="noopener" id="ios-download-btn" aria-label="Download on the App Store">
             <img src="/assets/app-store-badge.svg" alt="Download on the App Store" class="appstore-badge appstore-badge-lg" width="180" height="60">
           </a>
-          <a href="https://open-vsx.org/extension/zerog-ai/zerog-vscode-bridge" target="_blank" rel="noopener" class="btn-outline btn-lg" id="main-download-btn" data-track="Add to Antigravity — Open VSX download">
+          <a href="/connect" class="btn-outline btn-lg" id="main-download-btn" data-track="Add to Antigravity — Open VSX download">
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
-            Download for PC &amp; Mac
+            Get the extension
           </a>
         </div>
-        <p class="download-note">iPhone app: free on the App Store · Antigravity extension for Windows &amp; macOS · Android later<br>
+        <p class="download-note">iPhone app: free on the App Store · Antigravity extension for Windows &amp; macOS · iPhone today<br>
           Or install it straight from inside Antigravity: <b>Extensions → search “ZeroG Mobile Bridge”</b>.</p>
       </div>
     </div>
@@ -562,11 +555,11 @@ body { font-family: 'Inter', sans-serif; background: var(--bg); color: var(--tex
     <div class="faq-list">
       <details>
         <summary>Do I need Antigravity to use ZeroG?</summary>
-        <p>Yes. ZeroG is the mobile companion for the Antigravity AI IDE — it connects directly to your running Antigravity session. Antigravity is desktop-only, and ZeroG is the way to use it from your phone.</p>
+        <p>Yes. ZeroG is the companion app for the Antigravity IDE: it connects to your running Antigravity session on your computer. ZeroG is the iPhone app for it.</p>
       </details>
       <details>
-        <summary>Is my data private?</summary>
-        <p>Your AI model and your code stay on your own machine. ZeroG runs nothing on our servers except the encrypted relay that passes messages between your phone and your PC. Your code is never stored or processed on a third-party AI service.</p>
+        <summary>How does my phone connect to my computer?</summary>
+        <p>Your phone and your computer connect through ZeroG's relay over HTTPS. Antigravity runs on your computer.</p>
       </details>
       <details>
         <summary>How do I connect ZeroG to Antigravity?</summary>
@@ -578,11 +571,11 @@ body { font-family: 'Inter', sans-serif; background: var(--bg); color: var(--tex
       </details>
       <details>
         <summary>Which phones are supported?</summary>
-        <p>iOS is available now on the App Store. Android is coming soon.</p>
+        <p>ZeroG works on iPhone today.</p>
       </details>
       <details>
         <summary>How much does ZeroG cost?</summary>
-        <p>ZeroG is free forever with ads (1 paired device). ZeroG Pro is $12.99/month — and your first month is just $8.99 with the introductory offer — for no ads, unlimited devices, and priority relay and support.</p>
+        <p>ZeroG is free with ads on one paired device. ZeroG Pro is $3.99 per month and removes ads and adds unlimited paired devices.</p>
       </details>
     </div>
     <div style="text-align:center; margin-top:30px;">

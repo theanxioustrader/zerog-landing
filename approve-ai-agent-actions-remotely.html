@@ -25,7 +25,7 @@
   {"@context":"https://schema.org","@type":"Article","headline":"How to Approve AI Agent Actions When You're Away From Your Desk","description":"How to answer, approve, and redirect an AI coding agent from your phone, including for the Google Antigravity IDE.","image":"https://zerog-ai.com/assets/og-image.png","datePublished":"2026-08-05","dateModified":"2026-08-12","author":{"@type":"Organization","name":"ZeroG"},"publisher":{"@type":"Organization","name":"ZeroG","logo":{"@type":"ImageObject","url":"https://zerog-ai.com/assets/app-icon.png"}},"mainEntityOfPage":"https://zerog-ai.com/approve-ai-agent-actions-remotely"}
   </script>
   <script type="application/ld+json">
-  {"@context":"https://schema.org","@type":"SoftwareApplication","name":"ZeroG: Remote for Antigravity","alternateName":"ZeroG","applicationCategory":"DeveloperApplication","operatingSystem":"iOS 15.1+","description":"ZeroG is the mobile companion for the Google Antigravity AI IDE. It requires the desktop Antigravity IDE to be running — ZeroG does not work standalone. Send commands, run terminal commands, and watch your AI agent's responses stream live from your phone.","url":"https://zerog-ai.com/","downloadUrl":"https://apps.apple.com/us/app/id6763589468","image":"https://zerog-ai.com/assets/og-image.png","offers":[{"@type":"Offer","name":"Free","price":"0","priceCurrency":"USD","description":"Full access, ad-supported. 1 paired device."},{"@type":"Offer","name":"Pro","price":"12.99","priceCurrency":"USD","description":"No ads, unlimited devices, priority relay & support."}],"publisher":{"@type":"Organization","name":"ZeroG"}}
+  {"@context":"https://schema.org","@type":"SoftwareApplication","name":"ZeroG: Remote for Antigravity","alternateName":"ZeroG","applicationCategory":"DeveloperApplication","operatingSystem":"iOS 15.1+","description":"ZeroG is the mobile companion for the Google Antigravity AI IDE. It requires the desktop Antigravity IDE to be running — ZeroG does not work standalone. Send commands, run terminal commands, and watch your AI agent's responses stream live from your phone.","url":"https://zerog-ai.com/","downloadUrl":"https://apps.apple.com/us/app/id6763589468","image":"https://zerog-ai.com/assets/og-image.png","offers":[{"@type":"Offer","name":"Free","price":"0","priceCurrency":"USD","description":"Ad-supported."},{"@type":"Offer","name":"Pro","price":"3.99","priceCurrency":"USD","description":"No ads, unlimited paired devices."}],"publisher":{"@type":"Organization","name":"ZeroG"}}
   </script>
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
@@ -33,7 +33,7 @@
   {"@type":"Question","name":"Why do AI coding agents stop and wait for approval?","acceptedAnswer":{"@type":"Answer","text":"Agentic IDEs deliberately pause before consequential steps — ambiguous decisions, destructive commands, or scope changes — and ask you to confirm or choose. It's a safety feature, but it means an unattended agent can sit idle from the moment it asks until the moment you answer."}},
   {"@type":"Question","name":"Can I approve Antigravity agent actions from my phone?","acceptedAnswer":{"@type":"Answer","text":"Yes. ZeroG connects to your running desktop Antigravity session, streams the agent's questions to your iPhone the moment they're asked, and sends your answer back into Antigravity's chat — over Wi-Fi or cellular, from anywhere."}},
   {"@type":"Question","name":"Can I also stop an agent remotely, not just approve it?","acceptedAnswer":{"@type":"Answer","text":"Yes. Because your messages land in the live session, you can tell the agent to stop, change direction, or skip a step, and you can run terminal commands on your computer from the phone — the same control you'd have at the keyboard."}},
-  {"@type":"Question","name":"Is remote approval safe?","acceptedAnswer":{"@type":"Answer","text":"The mechanics matter: with ZeroG, your code and AI model never leave your machine, the phone-to-desktop link is an encrypted relay, and only devices you've explicitly paired can reach your session. Approving a step from your phone is the same action as approving it at your desk — just sooner."}},
+  {"@type":"Question","name":"How does remote approval work?","acceptedAnswer":{"@type":"Answer","text":"When the agent asks for permission, you get the prompt on your phone. Approve it with a button, or approve or reject by sending the word. Your phone and your computer connect through ZeroG's relay over HTTPS."}},
   {"@type":"Question","name":"Why aren't approval requests showing on my phone?","acceptedAnswer":{"@type":"Answer","text":"Chat can work while approvals stay silent — they use different plumbing. Approval detection needs a one-time desktop setup that older versions of the extension skipped without telling you. Update the ZeroG extension to 3.4.1 or newer: the Antigravity status bar then shows ZeroG Approvals ON/OFF, and if it's OFF a Fix-it button repairs the setup in one click (on Windows it creates an Antigravity (ZeroG) Desktop shortcut — launch from that one)."}}
   ]}
   </script>
@@ -172,7 +172,7 @@ body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--text);-webk
     </ol>
     <p>Until the setup is done, ZeroG now says so plainly — on the desktop <em>and</em> on your phone — instead of failing silently like older versions could.</p>
 
-    <h3>Watch the full setup (2 minutes)</h3>
+    <h3>Watch the full setup</h3>
     <video class="setup-video" controls preload="metadata" playsinline poster="/assets/og-image.png">
       <source src="/assets/zerog-howto.mp4" type="video/mp4">
     </video>
@@ -209,8 +209,8 @@ body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--text);-webk
         <p>Yes. Because your messages land in the live session, you can tell the agent to stop, change direction, or skip a step, and you can run terminal commands on your computer from the phone — the same control you'd have at the keyboard.</p>
       </details>
       <details>
-        <summary>Is remote approval safe?</summary>
-        <p>The mechanics matter: with ZeroG, your code and AI model never leave your machine, the phone-to-desktop link is an encrypted relay, and only devices you've explicitly paired can reach your session. Approving a step from your phone is the same action as approving it at your desk — just sooner.</p>
+        <summary>How does remote approval work?</summary>
+        <p>When the agent asks for permission, you get the prompt on your phone. Approve it with a button, or approve or reject by sending the word. Your phone and your computer connect through ZeroG's relay over HTTPS.</p>
       </details>
       <details>
         <summary>Why aren't approval requests showing on my phone?</summary>

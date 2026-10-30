@@ -27,8 +27,8 @@
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
   {"@type":"Question","name":"Are there free or open-source alternatives to ZeroG?","acceptedAnswer":{"@type":"Answer","text":"Yes. Several community, open-source projects mirror an Antigravity session to a phone browser over your local network. They're free and self-hosted, but typically require cloning a repository, running your own server or terminal commands, and setting up a tunnel yourself for access beyond your home Wi-Fi."}},
-  {"@type":"Question","name":"Is ZeroG open source?","acceptedAnswer":{"@type":"Answer","text":"No. ZeroG is a closed-source commercial app distributed through the App Store. It's free to use with ads and one paired device; ZeroG Pro ($12.99/month; first month $8.99) removes ads and adds unlimited paired devices."}},
-  {"@type":"Question","name":"Which should I use, ZeroG or an open-source remote?","acceptedAnswer":{"@type":"Answer","text":"If you're comfortable running your own server, configuring a tunnel, and maintaining the setup yourself, an open-source remote can work well and costs nothing. If you want a working setup in about a minute that also connects over cellular without any tunnel configuration, ZeroG is built for that."}},
+  {"@type":"Question","name":"Is ZeroG open source?","acceptedAnswer":{"@type":"Answer","text":"No. ZeroG is a closed-source commercial app distributed through the App Store. It is free to use with ads and one paired device; ZeroG Pro ($3.99 per month) removes ads and adds unlimited paired devices."}},
+  {"@type":"Question","name":"Which should I use, ZeroG or an open-source remote?","acceptedAnswer":{"@type":"Answer","text":"If you're comfortable running your own server, configuring a tunnel, and maintaining the setup yourself, an open-source remote can work well and costs nothing. If you want a setup that does not need a tunnel or a server to run yourself, ZeroG is built for that."}},
   {"@type":"Question","name":"Is ZeroG affiliated with Google or the Antigravity team?","acceptedAnswer":{"@type":"Answer","text":"No. ZeroG is an independent product and is not affiliated with, endorsed by, or sponsored by Antigravity or Google DeepMind."}}
   ]}
   </script>
@@ -118,7 +118,7 @@ td strong,th strong{color:var(--text)}
     <p>Several community projects exist that bridge Antigravity to a mobile browser over your local network. They're free and self-hosted. Setting one up typically means cloning a repository, running a local server or terminal commands, and — if you want access away from your home Wi-Fi — arranging a tunnel (for example ngrok, Tailscale or a Cloudflare Tunnel). Some projects have made this easier than others: a few now set the tunnel up for you in one click, while others still expect you to configure it yourself. Feature sets vary from project to project and change as maintainers update them, so check each project's own repository for current capabilities before relying on one.</p>
 
     <h2>How ZeroG works</h2>
-    <p>ZeroG is a dedicated iPhone app built specifically for Antigravity. You install the ZeroG extension in Antigravity, pair your phone by scanning a QR code, and you're connected — no repository to clone, no server to run, no tunnel to configure. It connects over Wi-Fi or cellular through an encrypted relay, and your code and AI model stay on your own machine the whole time.</p>
+    <p>ZeroG is a dedicated iPhone app built specifically for Antigravity. You install the ZeroG extension in Antigravity, pair your phone by scanning a QR code, and you're connected — no repository to clone, no server to run, no tunnel to configure. It connects over Wi-Fi or cellular through ZeroG's relay over HTTPS. Antigravity runs on your computer.</p>
 
     <h2>The named alternatives (checked August 2026)</h2>
     <p>These are the tools people actually compare ZeroG against. Every figure below was checked on 3 August 2026 against the Open VSX API, the App Store and each project's own page.</p>
@@ -128,9 +128,9 @@ td strong,th strong{color:var(--text)}
           <tr><th>Tool</th><th>What it is</th><th>Runs on</th><th>How it reaches your desktop</th><th>Cost</th></tr>
         </thead>
         <tbody>
-          <tr><td><strong class="col-zerog">ZeroG</strong></td><td>Native iPhone app + Antigravity extension</td><td>iPhone (iOS 15.1+); Windows or macOS desktop</td><td>Scan a QR code once, then an encrypted relay — Wi-Fi or cellular, nothing to configure</td><td>Free (ad-supported); Pro $12.99/mo</td></tr>
+          <tr><td><strong class="col-zerog">ZeroG</strong></td><td>Native iPhone app + Antigravity extension</td><td>iPhone (iOS 15.1+); Windows or macOS desktop</td><td>Scan a QR code once, then ZeroG's relay over HTTPS — Wi-Fi or cellular, nothing to configure</td><td>Free (ad-supported); Pro $3.99/mo</td></tr>
           <tr><td><strong>Antigravity Remote Control</strong> (hasugoii)</td><td>Extension you drive from your phone's browser</td><td>Any phone with a browser</td><td>One-click Cloudflare tunnel + QR code</td><td>Free · 61,262 installs on Open VSX</td></tr>
-          <tr><td><strong>AG Remote</strong></td><td>Native iPhone app + desktop host app</td><td>iPhone; <strong>macOS host only</strong></td><td>QR pairing, end-to-end encrypted, outbound-only connection</td><td>$49 early-adopter lifetime ($99 regular)</td></tr>
+          <tr><td><strong>AG Remote</strong></td><td>Native iPhone app + desktop host app</td><td>iPhone; <strong>macOS host only</strong></td><td>QR pairing, outbound-only connection</td><td>$49 early-adopter lifetime ($99 regular)</td></tr>
           <tr><td><strong>AntigravityMobile</strong> (AvenalJ)</td><td>Self-hosted dashboard you run yourself</td><td>Android/browser; desktop side tested on Windows</td><td>Tailscale recommended; Cloudflare quick tunnel optional</td><td>Free · MIT open source · 155 stars</td></tr>
           <tr><td><strong>Mobile IDE for Antigravity AI</strong></td><td>Native iPhone app + desktop extension</td><td>iPhone, <strong>requires iOS 18.6+</strong></td><td>Desktop extension, internet on both ends</td><td>Free · 4.38★ from 21 ratings</td></tr>
         </tbody>
@@ -149,10 +149,10 @@ td strong,th strong{color:var(--text)}
           <tr><th>&nbsp;</th><th class="col-zerog">ZeroG</th><th>Open-source remotes</th></tr>
         </thead>
         <tbody>
-          <tr><td><strong>Setup</strong></td><td>Install app + extension, scan a QR code — about a minute</td><td>Clone a repo, run a server/terminal commands; setup time varies by project</td></tr>
+          <tr><td><strong>Setup</strong></td><td>Install app + extension, scan a QR code</td><td>Clone a repo, run a server/terminal commands; setup time varies by project</td></tr>
           <tr><td><strong>Access away from home Wi-Fi</strong></td><td>Built in — works over cellular out of the box</td><td>Goes through a tunnel — one click on some projects, manual setup on others</td></tr>
           <tr><td><strong>Maintenance</strong></td><td>Updated and maintained as an App Store app</td><td>You maintain the install; depends on the project staying active</td></tr>
-          <tr><td><strong>Cost</strong></td><td>Free (ad-supported); Pro is $12.99/mo, no ads, unlimited devices</td><td>Free, self-hosted</td></tr>
+          <tr><td><strong>Cost</strong></td><td>Free (ad-supported); Pro is $3.99/mo, no ads, unlimited paired devices</td><td>Free, self-hosted</td></tr>
           <tr><td><strong>Support</strong></td><td>Email support, App Store reviews</td><td>Whatever the project's maintainers and community provide</td></tr>
           <tr><td><strong>Where code/AI runs</strong></td><td>On your own machine; ZeroG only relays messages</td><td>On your own machine, same principle — verify per project</td></tr>
         </tbody>
@@ -160,11 +160,11 @@ td strong,th strong{color:var(--text)}
     </div>
 
     <div class="callout">
-      <b>Being fair:</b> if you're comfortable maintaining your own server and tunnel, an open-source remote costs nothing and gives you full control of the code. ZeroG trades that DIY flexibility for a setup that works in about a minute and reaches you over cellular without any extra configuration.
+      <b>Being fair:</b> if you're comfortable maintaining your own server and tunnel, an open-source remote costs nothing and gives you full control of the code. ZeroG trades that DIY flexibility for a setup that needs no server or tunnel of your own.
     </div>
 
     <h2>Which should you use?</h2>
-    <p>If you enjoy tinkering, already run your own tunnels, and mainly need access on your home network, an open-source remote is a reasonable, free choice. If you want it working in under a minute and reachable from anywhere without setting up infrastructure yourself, ZeroG is built for that.</p>
+    <p>If you enjoy tinkering, already run your own tunnels, and mainly need access on your home network, an open-source remote is a reasonable, free choice. If you want it working without setting up infrastructure yourself, ZeroG is built for that.</p>
 
     <div class="cta-box">
       <p>ZeroG is the mobile companion for the Google Antigravity IDE — available now on the App Store.</p>
@@ -179,11 +179,11 @@ td strong,th strong{color:var(--text)}
       </details>
       <details>
         <summary>Is ZeroG open source?</summary>
-        <p>No. ZeroG is a closed-source commercial app distributed through the App Store. It's free to use with ads and one paired device; ZeroG Pro ($12.99/month; first month $8.99) removes ads and adds unlimited paired devices.</p>
+        <p>No. ZeroG is a closed-source commercial app distributed through the App Store. It is free to use with ads and one paired device; ZeroG Pro ($3.99 per month) removes ads and adds unlimited paired devices.</p>
       </details>
       <details>
         <summary>Which should I use, ZeroG or an open-source remote?</summary>
-        <p>If you're comfortable running your own server, configuring a tunnel, and maintaining the setup yourself, an open-source remote can work well and costs nothing. If you want a working setup in about a minute that also connects over cellular without any tunnel configuration, ZeroG is built for that.</p>
+        <p>If you're comfortable running your own server, configuring a tunnel, and maintaining the setup yourself, an open-source remote can work well and costs nothing. If you want a setup that does not need a tunnel or a server to run yourself, ZeroG is built for that.</p>
       </details>
       <details>
         <summary>Is ZeroG affiliated with Google or the Antigravity team?</summary>

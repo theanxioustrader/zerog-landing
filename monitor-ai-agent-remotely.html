@@ -25,15 +25,15 @@
   {"@context":"https://schema.org","@type":"Article","headline":"How to Monitor a Long-Running AI Coding Agent Remotely (2026)","description":"How to watch a long-running AI coding agent from your phone, what to monitor, and how to set it up for Google Antigravity.","image":"https://zerog-ai.com/assets/og-image.png","datePublished":"2026-08-05","dateModified":"2026-08-05","author":{"@type":"Organization","name":"ZeroG"},"publisher":{"@type":"Organization","name":"ZeroG","logo":{"@type":"ImageObject","url":"https://zerog-ai.com/assets/app-icon.png"}},"mainEntityOfPage":"https://zerog-ai.com/monitor-ai-agent-remotely"}
   </script>
   <script type="application/ld+json">
-  {"@context":"https://schema.org","@type":"SoftwareApplication","name":"ZeroG: Remote for Antigravity","alternateName":"ZeroG","applicationCategory":"DeveloperApplication","operatingSystem":"iOS 15.1+","description":"ZeroG is the mobile companion for the Google Antigravity AI IDE. It requires the desktop Antigravity IDE to be running — ZeroG does not work standalone. Send commands, run terminal commands, and watch your AI agent's responses stream live from your phone.","url":"https://zerog-ai.com/","downloadUrl":"https://apps.apple.com/us/app/id6763589468","image":"https://zerog-ai.com/assets/og-image.png","offers":[{"@type":"Offer","name":"Free","price":"0","priceCurrency":"USD","description":"Full access, ad-supported. 1 paired device."},{"@type":"Offer","name":"Pro","price":"12.99","priceCurrency":"USD","description":"No ads, unlimited devices, priority relay & support."}],"publisher":{"@type":"Organization","name":"ZeroG"}}
+  {"@context":"https://schema.org","@type":"SoftwareApplication","name":"ZeroG: Remote for Antigravity","alternateName":"ZeroG","applicationCategory":"DeveloperApplication","operatingSystem":"iOS 15.1+","description":"ZeroG is the mobile companion for the Google Antigravity AI IDE. It requires the desktop Antigravity IDE to be running — ZeroG does not work standalone. Send commands, run terminal commands, and watch your AI agent's responses stream live from your phone.","url":"https://zerog-ai.com/","downloadUrl":"https://apps.apple.com/us/app/id6763589468","image":"https://zerog-ai.com/assets/og-image.png","offers":[{"@type":"Offer","name":"Free","price":"0","priceCurrency":"USD","description":"Ad-supported."},{"@type":"Offer","name":"Pro","price":"3.99","priceCurrency":"USD","description":"No ads, unlimited paired devices."}],"publisher":{"@type":"Organization","name":"ZeroG"}}
   </script>
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
   {"@type":"Question","name":"How do I monitor a long-running AI coding agent remotely?","acceptedAnswer":{"@type":"Answer","text":"Connect a second device to the machine the agent runs on. The practical options are a remote-desktop or SSH session into your computer, or a purpose-built companion app that streams the agent's chat and terminal output to your phone. For the Google Antigravity IDE, ZeroG is a companion app that pairs your iPhone to the running desktop session and streams the agent's replies and terminal output live."}},
   {"@type":"Question","name":"What should I actually watch while an agent runs?","acceptedAnswer":{"@type":"Answer","text":"Three things: the agent's chat (is it asking a question or announcing a decision?), the terminal output (are builds and tests passing?), and the session status (is it still running, finished, or stalled waiting on you?)."}},
-  {"@type":"Question","name":"Can I monitor an Antigravity agent from my phone?","acceptedAnswer":{"@type":"Answer","text":"Yes. Antigravity itself is desktop-only, but the ZeroG companion app connects to your running Antigravity session and streams the agent's chat and terminal output to your iPhone in real time, over Wi-Fi or cellular."}},
+  {"@type":"Question","name":"Can I monitor an Antigravity agent from my phone?","acceptedAnswer":{"@type":"Answer","text":"Yes. The ZeroG companion app connects to your running Antigravity session and shows the agent's replies on your iPhone, over Wi-Fi or cellular."}},
   {"@type":"Question","name":"Can I intervene remotely, or only watch?","acceptedAnswer":{"@type":"Answer","text":"You can intervene. From the phone you can answer the agent's questions, send follow-up instructions, redirect it, or stop it — the same inputs you'd give at the keyboard."}},
-  {"@type":"Question","name":"Does remote monitoring send my code to a third party?","acceptedAnswer":{"@type":"Answer","text":"It shouldn't, and with ZeroG it doesn't — your code and AI model stay on your own machine, and ZeroG only relays messages between your phone and your PC over an encrypted connection."}}
+  {"@type":"Question","name":"How does ZeroG connect my phone to my computer?","acceptedAnswer":{"@type":"Answer","text":"Your phone and your computer connect through ZeroG's relay over HTTPS. Antigravity runs on your computer."}}
   ]}
   </script>
   <style>
@@ -138,7 +138,7 @@ body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--text);-webk
       <li><strong>Live terminal:</strong> stdout, stderr, and exit codes stream line by line, so a red test run is visible from the couch, the train, or the school pickup line.</li>
       <li><strong>Mission Control:</strong> a status dashboard showing your agent, recent commands, and relay connection at a glance.</li>
     </ul>
-    <p>One thing to be clear about: ZeroG is a <strong>companion that connects to the Google Antigravity IDE</strong> — it doesn't run the agent itself. Your computer stays on with Antigravity open, your code and AI model stay on your machine, and ZeroG relays messages between phone and desktop over an encrypted connection.</p>
+    <p>One thing to be clear about: ZeroG is a <strong>companion that connects to the Google Antigravity IDE</strong> — it doesn't run the agent itself. Your computer stays on with Antigravity open, Antigravity runs on your computer, and your phone and computer connect through ZeroG's relay over HTTPS.</p>
 
     <h2>Monitoring habits that work</h2>
     <ul>
@@ -164,15 +164,15 @@ body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--text);-webk
       </details>
       <details>
         <summary>Can I monitor an Antigravity agent from my phone?</summary>
-        <p>Yes. Antigravity itself is desktop-only, but the ZeroG companion app connects to your running Antigravity session and streams the agent's chat and terminal output to your iPhone in real time, over Wi-Fi or cellular.</p>
+        <p>Yes. The ZeroG companion app connects to your running Antigravity session and shows the agent's replies on your iPhone, over Wi-Fi or cellular.</p>
       </details>
       <details>
         <summary>Can I intervene remotely, or only watch?</summary>
         <p>You can intervene. From the phone you can answer the agent's questions, send follow-up instructions, redirect it, or stop it — the same inputs you'd give at the keyboard.</p>
       </details>
       <details>
-        <summary>Does remote monitoring send my code to a third party?</summary>
-        <p>It shouldn't, and with ZeroG it doesn't — your code and AI model stay on your own machine, and ZeroG only relays messages between your phone and your PC over an encrypted connection.</p>
+        <summary>How does ZeroG connect my phone to my computer?</summary>
+        <p>Your phone and your computer connect through ZeroG's relay over HTTPS. Antigravity runs on your computer.</p>
       </details>
     </div>
 

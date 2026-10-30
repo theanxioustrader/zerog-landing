@@ -71,11 +71,11 @@ details p { font-size: 15px; line-height: 1.7; color: var(--text-2); padding: 0 
     "@context": "https://schema.org",
     "@type": "FAQPage",
     "mainEntity": [
-      {"@type":"Question","name":"Do I need Antigravity to use ZeroG?","acceptedAnswer":{"@type":"Answer","text":"Yes. ZeroG is the mobile companion for the Antigravity AI IDE — it connects directly to your running Antigravity session. Antigravity is desktop-only, and ZeroG is the way to use it from your phone."}},
-      {"@type":"Question","name":"Is my data private?","acceptedAnswer":{"@type":"Answer","text":"Your AI model and your code stay on your own machine. ZeroG runs nothing on our servers except the encrypted relay that passes messages between your phone and your PC. Your code is never stored or processed on a third-party AI service."}},
+      {"@type":"Question","name":"Do I need Antigravity to use ZeroG?","acceptedAnswer":{"@type":"Answer","text":"Yes. ZeroG is the companion app for the Antigravity IDE: it connects to your running Antigravity session on your computer. ZeroG is the iPhone app for it."}},
+      {"@type":"Question","name":"How does my phone connect to my computer?","acceptedAnswer":{"@type":"Answer","text":"Your phone and your computer connect through ZeroG's relay over HTTPS. Antigravity runs on your computer."}},
       {"@type":"Question","name":"How do I connect ZeroG to Antigravity?","acceptedAnswer":{"@type":"Answer","text":"Install the \"ZeroG Mobile Bridge\" extension in Google Antigravity on your computer, then install the \"ZeroG: Remote for Antigravity\" app on your iPhone (iOS 15.1 or newer). On your computer, press Ctrl+Shift+P (Cmd+Shift+P on Mac), run \"ZeroG: Generate Secure Connection\", press Enter, click Generate Secure Connection, and scan the QR code with the app. Full steps are on the Connect page: https://zerog-ai.com/connect. Questions? hello@zerog-ai.com"}},
       {"@type":"Question","name":"Does ZeroG work over cellular / 5G?","acceptedAnswer":{"@type":"Answer","text":"Yes. As long as your computer is on with Antigravity running, you can connect from anywhere on Wi-Fi or cellular."}},
-      {"@type":"Question","name":"Which phones are supported?","acceptedAnswer":{"@type":"Answer","text":"iOS is available now on the App Store. Android is coming soon."}},
+      {"@type":"Question","name":"Which phones are supported?","acceptedAnswer":{"@type":"Answer","text":"ZeroG works on iPhone today. As long as your computer is on with Antigravity running, you can connect from anywhere on Wi-Fi or cellular."}},
       {"@type":"Question","name":"How much does ZeroG cost?","acceptedAnswer":{"@type":"Answer","text":"ZeroG is free forever with ads (1 paired device). ZeroG Pro is $12.99/month — and your first month is just $8.99 with the introductory offer — for no ads, unlimited devices, and priority relay and support."}}
     ]
   }
@@ -100,7 +100,7 @@ details p { font-size: 15px; line-height: 1.7; color: var(--text-2); padding: 0 
     </div>
     <p style="color:var(--muted);font-size:14px;margin-top:-8px">ZeroG for iPhone is now <b>on the App Store</b> — tap above to install it free.</p>
 
-    <h2>Watch the 2-minute setup</h2>
+    <h2>Watch the setup</h2>
     <p class="section-sub">The whole flow, narrated — from download to your first message from the couch.</p>
     <video controls preload="metadata" playsinline style="width:100%;border-radius:16px;border:1px solid var(--border);margin:8px 0 34px;display:block;background:#000">
       <source src="/assets/zerog-howto.mp4" type="video/mp4">
@@ -120,7 +120,7 @@ details p { font-size: 15px; line-height: 1.7; color: var(--text-2); padding: 0 
       <div class="step-num">2</div>
       <div>
         <h3>Install the ZeroG app on your iPhone.</h3>
-        <p>Get “ZeroG: Remote for Antigravity” from the App Store (iPhone, iOS 15.1 or newer). <a href="https://apps.apple.com/us/app/zerog-remote-for-antigravity/id6763589468?utm_source=website&amp;utm_medium=social&amp;utm_campaign=connect-page&amp;utm_content=connect-step2" target="_blank" rel="noopener" style="color:var(--accent-2)">Get it on the App Store</a></p>
+        <p>Get “ZeroG: Remote for Antigravity” from the App Store (iPhone, iOS 15.1 or newer). <a href="https://apps.apple.com/us/app/zerog-remote-for-antigravity/id6763589468?utm_source=website&amp;utm_medium=referral&amp;utm_campaign=connect-page&amp;utm_content=connect-step2" target="_blank" rel="noopener" style="color:var(--accent-2)">Get it on the App Store</a></p>
       </div>
     </div>
 
@@ -177,12 +177,12 @@ details p { font-size: 15px; line-height: 1.7; color: var(--text-2); padding: 0 
 
     <details>
       <summary>Do I need Antigravity to use ZeroG?</summary>
-      <p>Yes. ZeroG is the mobile companion for the Antigravity AI IDE — it connects directly to your running Antigravity session. Antigravity is desktop-only, and ZeroG is the way to use it from your phone.</p>
+      <p>Yes. ZeroG is the companion app for the Antigravity IDE: it connects to your running Antigravity session on your computer. ZeroG is the iPhone app for it.</p>
     </details>
 
     <details>
-      <summary>Is my data private?</summary>
-      <p>Your AI model and your code stay on your own machine. ZeroG runs nothing on our servers except the encrypted relay that passes messages between your phone and your PC. Your code is never stored or processed on a third-party AI service.</p>
+      <summary>How does my phone connect to my computer?</summary>
+      <p>Your phone and your computer connect through ZeroG's relay over HTTPS. Antigravity runs on your computer.</p>
     </details>
 
     <details>
@@ -207,12 +207,12 @@ details p { font-size: 15px; line-height: 1.7; color: var(--text-2); padding: 0 
 
     <details>
       <summary>How do I remove the ads?</summary>
-      <p>The free version shows an ad every few messages. Upgrading to Pro removes ads entirely and unlocks unlimited paired devices and priority speed. You can upgrade to Pro inside the app — it uses your Apple ID, and you can cancel anytime in your Apple ID settings.</p>
+      <p>The free version shows ads. ZeroG Pro is $3.99 per month: it removes ads and unlocks unlimited paired devices. You can upgrade inside the app; it uses your Apple ID, and you can cancel anytime in your Apple ID settings.</p>
     </details>
 
     <details>
       <summary>Which phones are supported?</summary>
-      <p>iOS is available now. Android is coming soon. As long as your computer is on, you can connect from anywhere on Wi-Fi or cellular.</p>
+      <p>ZeroG works on iPhone today. As long as your computer is on with Antigravity running, you can connect from anywhere on Wi-Fi or cellular.</p>
     </details>
 
     <details>
