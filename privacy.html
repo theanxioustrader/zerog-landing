@@ -56,7 +56,7 @@
           <li>The content of your AI conversations</li>
           <li>Your codebase or project files</li>
           <li>Personal identification information beyond what you provide</li>
-          <li>Location data</li>
+          <li>Precise location (GPS)</li>
           <li>Cross-app or cross-site tracking of your activity (the free version uses non-personalized ads only — see section 6)</li>
         </ul>
 
@@ -75,6 +75,7 @@
         <p>ZeroG uses the following third-party services:</p>
         <ul>
           <li><strong>Cloudflare</strong> — hosting and relay infrastructure. <a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noopener">Privacy Policy</a></li>
+          <li><strong>PostHog</strong> — anonymous website analytics and heatmaps (see section 7). <a href="https://posthog.com/privacy" target="_blank" rel="noopener">Privacy Policy</a></li>
           <li><strong>Microsoft Clarity</strong> — anonymous website analytics, heatmaps and session replay (see section 7). <a href="https://privacy.microsoft.com/privacystatement" target="_blank" rel="noopener">Privacy Policy</a></li>
           <li><strong>Sentry</strong> — anonymous crash &amp; error reporting. <a href="https://sentry.io/privacy/" target="_blank" rel="noopener">Privacy Policy</a></li>
           <li><strong>Unity Ads</strong> (Unity Technologies) — serves ads in the free version of the app. <a href="https://unity.com/legal/privacy-policy" target="_blank" rel="noopener">Privacy Policy</a></li>
@@ -88,11 +89,12 @@
         <h2>7. Website Analytics (zerog-ai.com)</h2>
         <p>Our website (separate from the app) collects <strong>anonymous, aggregate analytics</strong> so we can understand how people find and use the site. This includes: pages viewed, links and buttons clicked, how far down a page you scroll, time on page, whether a video was played, your referrer and any campaign tag, your device, browser and operating system, language, and your <strong>approximate location</strong> (city/country, derived from your IP at our edge — we do not store your IP or precise GPS location).</p>
         <p>To tell repeat visits apart we store a <strong>random, first-party identifier</strong> in your browser. It is not linked to your name, email, or any personal identity, it is never shared, and it is <strong>not used to track you across other websites</strong>. This data is stored in our own Cloudflare database and used only in aggregate. To opt out, you can block analytics with a browser extension or your browser's tracking-prevention setting.</p>
+        <p>We also use <strong>PostHog</strong> for anonymous product analytics and heatmaps on the website (pages viewed, clicks and scrolling). It does not create a profile of you unless you identify yourself, which the site never asks you to do. See the <a href="https://posthog.com/privacy" target="_blank" rel="noopener">PostHog Privacy Policy</a>.</p>
         <p>We also use <strong>Microsoft Clarity</strong> to capture aggregated, anonymized usage through behavioral metrics, heatmaps, and <strong>session replay</strong> (a reconstructed recording of mouse movement, clicks, scrolling and pages visited — text input is masked by default). This helps us understand and improve the site. This tool does not capture your typed personal information. See the <a href="https://privacy.microsoft.com/privacystatement" target="_blank" rel="noopener">Microsoft Privacy Statement</a>.</p>
 
         <h2>8. App Analytics (in the ZeroG app)</h2>
         <p>Separately from the website, the ZeroG app records <strong>which steps of setup you reach</strong>, so we can see where connecting a phone to a desktop breaks. This is counting, not content: it tells us <em>that</em> a step was reached, never <em>what</em> you did or said.</p>
-        <p>The complete list of what is recorded: the app was opened; the pairing scanner was opened; a pairing code was unreadable or was rejected as untrusted; pairing details were saved, or failed to save; the phone successfully reached your desktop; an approval request was shown; an approval was answered. Nothing else.</p>
+        <p>The complete list of what is recorded: the app was opened; the pairing scanner was opened; a pairing code was unreadable or was rejected as untrusted; pairing details were saved, or failed to save; the phone successfully reached your desktop; the desktop extension joined the connection; the connection dropped (with a short fixed reason such as "network" or "replaced by another phone"); the connection was refused (with a short fixed reason such as "pairing no longer matches"); the first message was sent and the first reply received (once per install); the camera was not available for scanning; an approval request was shown; an approval was answered. Nothing else. You can turn this off in the app under Settings.</p>
         <p>Each record carries only: a <strong>random identifier generated on your device when you install the app</strong> (not your device ID, not your advertising ID, and not derived from anything about you or your hardware), the step name, a short label such as &ldquo;approve&rdquo; or &ldquo;reject&rdquo;, the app version, whether you are on iOS or Android, your <strong>country</strong> (derived at our edge &mdash; <strong>your IP address is not stored</strong>), and the time.</p>
         <p>It never sends your messages or prompts, terminal output, file or project names, commands, your relay URL, your workspace ID, any token or password, your name, or your email address. This data is stored in our own Cloudflare database, used only in aggregate to improve setup, and is never sold or shared with data brokers or advertisers.</p>
         <p><strong>You can turn this off.</strong> Open <strong>Settings &rarr; Privacy</strong> in the app and switch off <strong>&ldquo;Share anonymous usage.&rdquo;</strong> Nothing is sent after that.</p>
