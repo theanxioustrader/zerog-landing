@@ -30,7 +30,6 @@
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
   {"@type":"Question","name":"Can you use Google Antigravity from your phone?","acceptedAnswer":{"@type":"Answer","text":"Yes. You use a companion app that connects to the Antigravity session already running on your computer. The companion sends your messages to the IDE and shows the agent's replies on your phone."}},
-  {"@type":"Question","name":"Is there an official Antigravity app for iPhone or Android?","acceptedAnswer":{"@type":"Answer","text":"No. Google Antigravity runs on Windows, macOS, and Linux desktops only. All mobile access, including ZeroG, comes from companion tools that bridge your phone to a running desktop session."}},
   {"@type":"Question","name":"What can I actually do from my phone?","acceptedAnswer":{"@type":"Answer","text":"With a companion like ZeroG you can chat with your Antigravity agent, answer its questions, run terminal commands on your computer, and watch responses and terminal output stream back live — over Wi-Fi or cellular."}},
   {"@type":"Question","name":"Does my computer need to stay on?","acceptedAnswer":{"@type":"Answer","text":"Yes. Your phone is reaching into the Antigravity session running on your desktop. If the computer is off or Antigravity is closed, there's nothing to connect to — the phone is the remote, not a replacement for the IDE."}},
   {"@type":"Question","name":"How do I set it up?","acceptedAnswer":{"@type":"Answer","text":"Install the ZeroG Mobile Bridge extension in Antigravity, install the ZeroG app on your iPhone, then click Connect my iPhone in the welcome message (or run ZeroG: Generate Secure Connection) and scan the QR code."}}
@@ -106,7 +105,7 @@ body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--text);-webk
     <div class="meta">GUIDE · UPDATED AUGUST 2026</div>
     <h1>Can You Use Google Antigravity From Your Phone?</h1>
 
-    <p class="lede"><strong>Short answer: yes — but not with an official app.</strong> Google Antigravity is desktop-only, so you use a mobile companion app that connects to the Antigravity session already running on your computer. The companion relays your messages and commands to the desktop IDE and streams the agent's replies back to your phone, over Wi-Fi or cellular.</p>
+    <p class="lede"><strong>Short answer: yes.</strong> You use a companion app that connects to the Antigravity session already running on your computer. The companion sends your messages to the IDE and shows the agent's replies on your phone, over Wi-Fi or cellular.</p>
 
     <h2>How the companion works</h2>
     <p>Antigravity runs on your computer: a full code editor with an AI agent working inside your local project. A companion app such as <a href="/">ZeroG</a> is a bridge between your phone and the Antigravity session that is already open on your computer. Nothing runs on the phone by itself.</p>
@@ -125,10 +124,10 @@ body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--text);-webk
     <p>ZeroG is a free iPhone app that pairs with an extension you install inside Antigravity:</p>
     <ol>
       <li><strong>Get the app.</strong> Download <a href="https://apps.apple.com/us/app/id6763589468" target="_blank" rel="noopener">ZeroG from the App Store</a> — free.</li>
-      <li><strong>Add the extension.</strong> In Antigravity, open the Extensions panel, search <em>ZeroG</em>, and click <em>Install</em>. A setup wizard pops up.</li>
-      <li><strong>Pair the two.</strong> Follow the wizard to link your phone to your desktop — it takes about a minute.</li>
+      <li><strong>Add the extension.</strong> In Antigravity, open the Extensions panel, search <em>ZeroG Mobile Bridge</em>, and click <em>Install</em>. A one-time welcome message appears with a Connect my iPhone button.</li>
+      <li><strong>Pair the two.</strong> Click Connect my iPhone, then scan the QR code with the ZeroG app.</li>
     </ol>
-    <p>The <a href="/connect">full setup guide</a> walks through every step with screenshots. Once paired, the connection works from anywhere over Wi-Fi or cellular through an encrypted relay, and your code and AI model stay on your own machine.</p>
+    <p>The <a href="/connect">full setup guide</a> walks through every step. Once paired, the connection works from anywhere over Wi-Fi or cellular through ZeroG's relay over HTTPS. Antigravity runs on your computer.</p>
 
     <h2>The honest limits</h2>
     <ul>
@@ -147,10 +146,6 @@ body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--text);-webk
       <details>
         <summary>Can you use Google Antigravity from your phone?</summary>
         <p>Yes. You use a companion app that connects to the Antigravity session already running on your computer. The companion sends your messages to the IDE and shows the agent's replies on your phone.</p>
-      </details>
-      <details>
-        <summary>Is there an official Antigravity app for iPhone or Android?</summary>
-        <p>No. Google Antigravity runs on Windows, macOS, and Linux desktops only. All mobile access, including ZeroG, comes from companion tools that bridge your phone to a running desktop session.</p>
       </details>
       <details>
         <summary>What can I actually do from my phone?</summary>

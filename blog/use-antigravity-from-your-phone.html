@@ -20,7 +20,6 @@
   </script>
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
-  {"@type":"Question","name":"Does Google Antigravity have an official mobile app?","acceptedAnswer":{"@type":"Answer","text":"No. Antigravity is desktop-only. Mobile access comes from companion tools that bridge your phone to your running desktop session."}},
   {"@type":"Question","name":"Can I use Antigravity over cellular / 5G, not just Wi-Fi?","acceptedAnswer":{"@type":"Answer","text":"Yes — with a companion like ZeroG, as long as your computer is on with Antigravity running, you can connect from anywhere on Wi-Fi or cellular."}},
   {"@type":"Question","name":"Which phones are supported?","acceptedAnswer":{"@type":"Answer","text":"ZeroG works on iPhone today. Open-source options work in any mobile browser."}},
   {"@type":"Question","name":"Do I need to keep my computer on?","acceptedAnswer":{"@type":"Answer","text":"Yes. The agent runs on your PC, so your computer and Antigravity must be running for your phone to connect."}}
@@ -84,7 +83,7 @@ body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--text);-webk
     <div class="meta">JUNE 28, 2026 · GUIDE</div>
     <h1>How to Use Google Antigravity From Your Phone (2026 Guide)</h1>
 
-    <p>Google Antigravity is one of the fastest-growing agentic coding platforms of the past year — but it has one real limitation: <strong>it's desktop-only.</strong> There's no official mobile app. So when you kick off a long agent run and then need to step away from your machine, you're stuck either babysitting the desk or losing visibility into what your agent is doing.</p>
+    <p>Google Antigravity runs agents for long stretches. When you kick off a long agent run and then need to step away from your machine, you can lose visibility into what your agent is doing. A companion app lets you follow it from your phone. Google also offers its own browser-based Remote Control, documented for the Antigravity App and CLI (<a href="https://antigravity.google/docs/remote-control">documentation</a>).</p>
     <p>The good news: you <em>can</em> use Antigravity from your phone today. This guide covers whether it's possible, why you'd want to, the options available in 2026, and a step-by-step setup.</p>
 
     <h2>Can you use Antigravity on mobile?</h2>
@@ -120,17 +119,15 @@ body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--text);-webk
     <h2>Is it safe to remote-control Antigravity?</h2>
     <p>A fair question, because you're connecting your phone to a machine running your code. Two things to look for in any solution:</p>
     <ul>
-      <li><strong>Where does your code and AI model run?</strong> With a good companion, both stay on <strong>your own machine</strong> — the tool only relays messages between your phone and PC, so your code is never stored or processed on a third-party AI service.</li>
+      <li><strong>Where does Antigravity run?</strong> On <strong>your own computer</strong>. A companion relays messages between your phone and your computer.</li>
       <li><strong>Does it modify Antigravity?</strong> Reputable remotes read the UI and relay your input rather than patching the app or intercepting its network traffic.</li>
     </ul>
-    <p>ZeroG follows this model: your model and code stay local, and only an encrypted relay links your phone to your PC.</p>
+    <p>ZeroG follows this model: Antigravity runs on your computer, and your phone and computer connect through ZeroG's relay over HTTPS.</p>
 
     <h2>One requirement to remember</h2>
     <p>Because your agent runs on your computer, <strong>your PC has to stay on with Antigravity open</strong> for your phone to reach it. For long sessions, set your computer not to sleep while plugged in.</p>
 
     <h2>FAQ</h2>
-    <p class="faq-q">Does Google Antigravity have an official mobile app?</p>
-    <p>No. Antigravity is desktop-only. Mobile access comes from companion tools that bridge your phone to your running desktop session.</p>
     <p class="faq-q">Can I use Antigravity over cellular / 5G, not just Wi-Fi?</p>
     <p>Yes — with a companion like ZeroG, as long as your computer is on with Antigravity running, you can connect from anywhere on Wi-Fi or cellular.</p>
     <p class="faq-q">Which phones are supported?</p>
