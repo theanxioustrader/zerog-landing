@@ -22,15 +22,15 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
   <script type="application/ld+json">
-  {"@context":"https://schema.org","@type":"Article","headline":"Control Your Antigravity AI Agent Remotely","description":"What Antigravity remote control means, how it works, and how to control your Antigravity AI agent from your phone.","image":"https://zerog-ai.com/assets/og-image.png","datePublished":"2026-08-02","dateModified":"2026-08-02","author":{"@type":"Organization","name":"ZeroG"},"publisher":{"@type":"Organization","name":"ZeroG","logo":{"@type":"ImageObject","url":"https://zerog-ai.com/assets/app-icon.png"}},"mainEntityOfPage":"https://zerog-ai.com/antigravity-remote-control"}
+  {"@context":"https://schema.org","@type":"Article","headline":"Control Your Antigravity AI Agent Remotely","description":"What Antigravity remote control means, how it works, and how to control your Antigravity AI agent from your phone.","image":"https://zerog-ai.com/assets/og-image.png","datePublished":"2026-08-02","dateModified":"2026-12-07","author":{"@type":"Organization","name":"ZeroG"},"publisher":{"@type":"Organization","name":"ZeroG","logo":{"@type":"ImageObject","url":"https://zerog-ai.com/assets/app-icon.png"}},"mainEntityOfPage":"https://zerog-ai.com/antigravity-remote-control"}
   </script>
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
   {"@type":"Question","name":"What does 'remote control' mean for Antigravity?","acceptedAnswer":{"@type":"Answer","text":"It means sending commands and messages to your Antigravity agent, and receiving its replies, from a device other than the computer Antigravity is running on — typically your phone — while Antigravity keeps running on your PC."}},
-  {"@type":"Question","name":"How does Antigravity remote control work?","acceptedAnswer":{"@type":"Answer","text":"A companion app, such as ZeroG, pairs to your Antigravity session with a QR code. From then on, messages you send from your phone go into Antigravity's chat, and the agent's replies come back to your phone through ZeroG's relay over HTTPS."}},
-  {"@type":"Question","name":"Can I approve or steer agent actions remotely?","acceptedAnswer":{"@type":"Answer","text":"Yes. You can send follow-up instructions and answer the agent's questions from your phone in real time."}},
+  {"@type":"Question","name":"How does Antigravity remote control work?","acceptedAnswer":{"@type":"Answer","text":"A companion app, such as ZeroG, pairs to your Antigravity session with a QR code. From then on, messages you send from your phone go into Antigravity's chat, the agent's replies and approval prompts come back to your phone, and the terminal view lets you run commands and see the output, all through ZeroG's relay over HTTPS."}},
+  {"@type":"Question","name":"Can I approve or steer agent actions remotely?","acceptedAnswer":{"@type":"Answer","text":"Yes. When the agent asks for permission, you can approve or reject it from your phone (approving terminal commands needs a one-time setup on your computer: restart Antigravity once when ZeroG asks), and you can send follow-up instructions and answer its questions in real time."}},
   {"@type":"Question","name":"How does ZeroG connect my phone to my computer?","acceptedAnswer":{"@type":"Answer","text":"Your phone and your computer connect through ZeroG's relay over HTTPS. Antigravity runs on your computer."}},
-  {"@type":"Question","name":"What can't I do remotely?","acceptedAnswer":{"@type":"Answer","text":"Your computer has to stay on and Antigravity has to stay open — remote control reaches a running session, it doesn't start one from a cold machine. You also interact through chat, not Antigravity's full desktop editor UI."}}
+  {"@type":"Question","name":"What can't I do remotely?","acceptedAnswer":{"@type":"Answer","text":"Your computer has to stay on and Antigravity has to stay open — remote control reaches a running session, it doesn't start one from a cold machine. You also work through chat, approvals and the terminal view, not Antigravity's full desktop editor UI."}}
   ]}
   </script>
   <style>
@@ -100,20 +100,20 @@ body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--text);-webk
 
   <article class="article">
     <div class="crumb"><a href="/">← ZeroG</a></div>
-    <div class="meta">GUIDE · UPDATED AUGUST 2026</div>
+    <div class="meta">GUIDE · UPDATED DECEMBER 2026</div>
     <h1>Control Your Antigravity AI Agent Remotely</h1>
 
-    <p class="lede"><strong>Short answer:</strong> Antigravity remote control means sending commands to your desktop AI agent and getting its responses back from another device — usually your phone — while Antigravity keeps running on your computer. A mobile companion app like ZeroG pairs to your session by QR code and relays chat messages between your phone and your computer through ZeroG's relay over HTTPS.</p>
+    <p class="lede"><strong>Short answer:</strong> Antigravity remote control means sending commands to your desktop AI agent and getting its responses back from another device — usually your phone — while Antigravity keeps running on your computer. A mobile companion app like ZeroG pairs to your session by QR code and relays chat, approvals and the terminal view between your phone and your computer through ZeroG's relay over HTTPS.</p>
 
     <h2>What does "remote control" mean for Antigravity?</h2>
-    <p>Antigravity itself doesn't move anywhere — it stays running on your PC. "Remote control" refers to a second device, connected to that same session, that can send input and receive output. You're not accessing a copy of Antigravity; you're reaching into the one that's already open on your desktop.</p>
+    <p>Antigravity itself doesn't move anywhere — it stays running on your PC. "Remote control" refers to a second device, connected to that same session, that can send input and receive output. You're not accessing a copy of Antigravity; you're reaching into the one that's already open on your desktop. Google offers a browser-based <a href="https://antigravity.google/docs/remote-control/" target="_blank" rel="noopener">Remote Control</a> for Antigravity. ZeroG is a native iPhone app focused on approvals, notifications and chat with your agent.</p>
 
     <h2>How does Antigravity remote control work?</h2>
     <p>With ZeroG, the mechanism is a paired relay:</p>
     <ol>
-      <li>The ZeroG extension runs inside Antigravity on your computer and generates a QR pairing code.</li>
+      <li>The ZeroG Mobile Bridge extension runs inside Antigravity on your computer and shows a QR pairing code.</li>
       <li>You scan that code once from the ZeroG app on your phone.</li>
-      <li>From then on, messages typed on your phone are injected into Antigravity's chat, and terminal commands run on your PC.</li>
+      <li>From then on, messages typed on your phone are injected into Antigravity's chat, approval prompts reach your phone, and terminal commands from the terminal view run on your computer.</li>
       <li>The agent's replies and terminal output stream back to your phone in real time.</li>
     </ol>
     <p>Nothing about Antigravity itself changes — ZeroG relays input and output, it doesn't modify the IDE or intercept its network traffic.</p>
@@ -129,7 +129,7 @@ body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--text);-webk
     </ul>
 
     <h2>What can't I do remotely?</h2>
-    <p>Your computer has to stay on with Antigravity open — remote control reaches a live session, it can't start Antigravity on a machine that's off or asleep. You're also working through chat and terminal from your phone, not Antigravity's full desktop editor interface.</p>
+    <p>Your computer has to stay on with Antigravity open — remote control reaches a live session, it can't start Antigravity on a machine that's off or asleep. You're also working through chat, approvals and the terminal view from your phone, not Antigravity's full desktop editor interface.</p>
 
     <div class="cta-box">
       <p>ZeroG is the mobile companion for the Google Antigravity IDE — available now on the App Store.</p>
@@ -144,11 +144,11 @@ body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--text);-webk
       </details>
       <details>
         <summary>How does Antigravity remote control work?</summary>
-        <p>A companion app, such as ZeroG, pairs to your Antigravity session with a QR code. From then on, messages you send from your phone go into Antigravity's chat, and the agent's replies come back to your phone through ZeroG's relay over HTTPS.</p>
+        <p>A companion app, such as ZeroG, pairs to your Antigravity session with a QR code. From then on, messages you send from your phone go into Antigravity's chat, the agent's replies and approval prompts come back to your phone, and the terminal view lets you run commands and see the output, all through ZeroG's relay over HTTPS.</p>
       </details>
       <details>
         <summary>Can I approve or steer agent actions remotely?</summary>
-        <p>Yes. You can send follow-up instructions and answer the agent's questions from your phone in real time.</p>
+        <p>Yes. When the agent asks for permission, you can approve or reject it from your phone (approving terminal commands needs a one-time setup on your computer: restart Antigravity once when ZeroG asks), and you can send follow-up instructions and answer its questions in real time.</p>
       </details>
       <details>
         <summary>How does ZeroG connect my phone to my computer?</summary>
@@ -156,7 +156,7 @@ body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--text);-webk
       </details>
       <details>
         <summary>What can't I do remotely?</summary>
-        <p>Your computer has to stay on and Antigravity has to stay open — remote control reaches a running session, it doesn't start one from a cold machine. You also interact through chat, not Antigravity's full desktop editor UI.</p>
+        <p>Your computer has to stay on and Antigravity has to stay open — remote control reaches a running session, it doesn't start one from a cold machine. You also work through chat, approvals and the terminal view, not Antigravity's full desktop editor UI.</p>
       </details>
     </div>
 
@@ -179,6 +179,7 @@ body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--text);-webk
         <a href="/alternatives">Alternatives</a>
         <a href="/privacy">Privacy</a>
         <a href="/terms">Terms</a>
+        <a href="/contact">Contact</a>
       </div>
     </div>
     <p class="disc">ZeroG is an independent product and is not affiliated with, endorsed by, or sponsored by Antigravity or Google DeepMind.</p>

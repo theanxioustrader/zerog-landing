@@ -42,6 +42,8 @@ h1 { font-size: clamp(32px, 5vw, 46px); font-weight: 900; letter-spacing: -1.5px
 .cta-row { display: flex; gap: 12px; flex-wrap: wrap; margin: 24px 0 8px; }
 .btn-primary { display: inline-flex; align-items: center; gap: 8px; background: linear-gradient(135deg, var(--accent), #14b8a6); color: #04241f; font-weight: 800; font-size: 15px; padding: 13px 24px; border-radius: 12px; text-decoration: none; }
 .btn-primary:hover { transform: translateY(-2px); }
+.btn-outline { display: inline-flex; align-items: center; gap: 8px; background: var(--surface-2); border: 1px solid var(--border); color: var(--text); font-weight: 700; font-size: 15px; padding: 12px 22px; border-radius: 12px; text-decoration: none; }
+.btn-outline:hover { border-color: var(--accent); }
 h2 { font-size: 26px; font-weight: 800; letter-spacing: -0.5px; margin: 56px 0 10px; }
 .section-sub { color: var(--text-2); font-size: 15px; margin-bottom: 26px; }
 .step { display: flex; gap: 18px; padding: 22px 0; border-bottom: 1px solid var(--border); }
@@ -73,9 +75,10 @@ details p { font-size: 15px; line-height: 1.7; color: var(--text-2); padding: 0 
     "mainEntity": [
       {"@type":"Question","name":"Do I need Antigravity to use ZeroG?","acceptedAnswer":{"@type":"Answer","text":"Yes. ZeroG is the companion app for the Antigravity IDE: it connects to your running Antigravity session on your computer. ZeroG is the iPhone app for it."}},
       {"@type":"Question","name":"How does my phone connect to my computer?","acceptedAnswer":{"@type":"Answer","text":"Your phone and your computer connect through ZeroG's relay over HTTPS. Antigravity runs on your computer."}},
-      {"@type":"Question","name":"How do I connect ZeroG to Antigravity?","acceptedAnswer":{"@type":"Answer","text":"Install the \"ZeroG Mobile Bridge\" extension in Google Antigravity on your computer, then install the \"ZeroG: Remote for Antigravity\" app on your iPhone (iOS 15.1 or newer). On your computer, press Ctrl+Shift+P (Cmd+Shift+P on Mac), run \"ZeroG: Generate Secure Connection\", press Enter, click Generate Secure Connection, and scan the QR code with the app. Full steps are on the Connect page: https://zerog-ai.com/connect. Questions? hello@zerog-ai.com"}},
+      {"@type":"Question","name":"How do I connect ZeroG to Antigravity?","acceptedAnswer":{"@type":"Answer","text":"Install the \"ZeroG: Remote for Antigravity\" app on your iPhone (iOS 15.1 or newer). In Antigravity on your computer, open the Extensions panel, search for \"ZeroG Mobile Bridge\" and click Install. The first time it starts, ZeroG shows a welcome message with a Connect my iPhone button that opens the QR code; any time after that, press Ctrl+Shift+P (Cmd+Shift+P on Mac), run \"ZeroG: Generate Secure Connection\" and click Generate Secure Connection. Then scan the QR code with the app. Full steps are on the Connect page: https://zerog-ai.com/connect. Questions? hello@zerog-ai.com"}},
       {"@type":"Question","name":"Does ZeroG work over cellular / 5G?","acceptedAnswer":{"@type":"Answer","text":"Yes. As long as your computer is on with Antigravity running, you can connect from anywhere on Wi-Fi or cellular."}},
-      {"@type":"Question","name":"Which phones are supported?","acceptedAnswer":{"@type":"Answer","text":"ZeroG works on iPhone today. As long as your computer is on with Antigravity running, you can connect from anywhere on Wi-Fi or cellular."}}
+      {"@type":"Question","name":"Which phones are supported?","acceptedAnswer":{"@type":"Answer","text":"ZeroG works on iPhone (iOS 15.1 or newer)."}},
+      {"@type":"Question","name":"How do I remove the ads?","acceptedAnswer":{"@type":"Answer","text":"ZeroG is free, with ads, and every feature is included: chat, approvals and the terminal view. ZeroG Pro is $3.99 per month and removes the ads. That is the only difference. You can upgrade inside the app with your Apple ID and cancel anytime in your Apple ID settings."}}
     ]
   }
   </script>
@@ -96,13 +99,14 @@ details p { font-size: 15px; line-height: 1.7; color: var(--text-2); padding: 0 
     <p class="lede">ZeroG is the companion app for Google Antigravity. Set it up once, in four steps.</p>
     <div class="cta-row">
       <a href="https://apps.apple.com/us/app/zerog-remote-for-antigravity/id6763589468" target="_blank" rel="noopener" class="btn-primary">Download on the App Store</a>
+      <a href="https://open-vsx.org/extension/zerog-ai/zerog-vscode-bridge" target="_blank" rel="noopener" class="btn-outline" data-track="Connect — extension on Open VSX">Get the extension (Open VSX)</a>
     </div>
-    <p style="color:var(--muted);font-size:14px;margin-top:-8px">ZeroG for iPhone is now <b>on the App Store</b> — tap above to install it free.</p>
+    <p style="color:var(--muted);font-size:14px;margin-top:-8px">The iPhone app is free on the App Store. The extension, <b>ZeroG Mobile Bridge</b>, installs from inside Antigravity (step 2).</p>
 
     <h2>Watch the setup</h2>
-    <p class="section-sub">The whole flow, narrated — from download to your first message from the couch.</p>
+    <p class="section-sub">The whole flow, from install to your first approval.</p>
     <video controls preload="metadata" playsinline style="width:100%;border-radius:16px;border:1px solid var(--border);margin:8px 0 34px;display:block;background:#000">
-      <source src="/assets/zerog-howto.mp4" type="video/mp4">
+      <source src="/assets/zerog-tutorial.mp4" type="video/mp4">
     </video>
 
     <h2>Set up in four steps</h2>
@@ -110,24 +114,24 @@ details p { font-size: 15px; line-height: 1.7; color: var(--text-2); padding: 0 
     <div class="step">
       <div class="step-num">1</div>
       <div>
-        <h3>Install the extension in Antigravity.</h3>
-        <p>Open the Extensions panel, search for “ZeroG Mobile Bridge”, and click Install.</p>
-      </div>
-    </div>
-
-    <div class="step">
-      <div class="step-num">2</div>
-      <div>
         <h3>Install the ZeroG app on your iPhone.</h3>
         <p>Get “ZeroG: Remote for Antigravity” from the App Store (iPhone, iOS 15.1 or newer). <a href="https://apps.apple.com/us/app/zerog-remote-for-antigravity/id6763589468?utm_source=website&amp;utm_medium=referral&amp;utm_campaign=connect-page&amp;utm_content=connect-step2" target="_blank" rel="noopener" style="color:var(--accent-2)">Get it on the App Store</a></p>
       </div>
     </div>
 
     <div class="step">
+      <div class="step-num">2</div>
+      <div>
+        <h3>Add the ZeroG Mobile Bridge extension to Antigravity.</h3>
+        <p>On the computer where Antigravity runs, open the Extensions panel, search for “ZeroG Mobile Bridge”, and click Install. (It comes from Open VSX: <a href="https://open-vsx.org/extension/zerog-ai/zerog-vscode-bridge" target="_blank" rel="noopener" style="color:var(--accent-2)">see the listing</a>.)</p>
+      </div>
+    </div>
+
+    <div class="step">
       <div class="step-num">3</div>
       <div>
-        <h3>Run the command on your computer.</h3>
-        <p>Press <code>Ctrl+Shift+P</code> (<code>Cmd+Shift+P</code> on Mac) and type “ZeroG: Generate Secure Connection”. Press Enter, then click <b>Generate Secure Connection</b>. A QR code appears.</p>
+        <h3>Open the QR code.</h3>
+        <p>The first time ZeroG starts, its welcome message has a <b>Connect my iPhone</b> button. One click opens the connect window with the QR code. Any time after that, press <code>Ctrl+Shift+P</code> (<code>Cmd+Shift+P</code> on Mac), run “ZeroG: Generate Secure Connection”, and click <b>Generate Secure Connection</b>. (Antigravity's Welcome page also lists these steps as “Connect your iPhone to ZeroG”.)</p>
       </div>
     </div>
 
@@ -135,7 +139,8 @@ details p { font-size: 15px; line-height: 1.7; color: var(--text-2); padding: 0 
       <div class="step-num">4</div>
       <div>
         <h3>Scan the QR code with the ZeroG app.</h3>
-        <p>Your phone is now connected to Antigravity.</p>
+        <p>Open the app on your iPhone and scan the code on your screen. When it works, the ZeroG icon at the bottom of Antigravity turns green with a check mark.</p>
+        <p style="margin-top:8px">To approve terminal commands from your phone, restart Antigravity once when ZeroG asks. That's a one-time setup; <a href="/approve-ai-agent-actions-remotely#setup" style="color:var(--accent-2)">more on approvals</a>.</p>
       </div>
     </div>
 
@@ -159,8 +164,8 @@ details p { font-size: 15px; line-height: 1.7; color: var(--text-2); padding: 0 
     <div class="step">
       <div class="step-num">★</div>
       <div>
-        <h3>Pair more than one computer</h3>
-        <p>Go to <b>Settings → Pair new device</b> and scan a new computer's code anytime. ZeroG Pro lets you keep multiple computers paired.</p>
+        <h3>Turn on the terminal</h3>
+        <p>The remote terminal is off by default. To turn it on, click <b>ZeroG Terminal: OFF</b> in Antigravity's status bar (the bar at the bottom of the window).</p>
       </div>
     </div>
 
@@ -168,7 +173,7 @@ details p { font-size: 15px; line-height: 1.7; color: var(--text-2); padding: 0 
       <div class="step-num">★</div>
       <div>
         <h3>Remove ads with Pro</h3>
-        <p>The free version shows an ad every few messages. <b>ZeroG Pro</b> removes ads and unlocks unlimited paired devices — enter your account email under <b>Settings → ZeroG Pro</b> to unlock it on your device.</p>
+        <p>Every feature is free; the free version shows an ad every few messages. <b>ZeroG Pro</b> ($3.99/month) removes the ads. Subscribe inside the app with your Apple ID.</p>
       </div>
     </div>
 
@@ -185,8 +190,13 @@ details p { font-size: 15px; line-height: 1.7; color: var(--text-2); padding: 0 
     </details>
 
     <details>
+      <summary>How do I connect ZeroG to Antigravity?</summary>
+      <p>Install the “ZeroG: Remote for Antigravity” app on your iPhone (iOS 15.1 or newer). In Antigravity on your computer, open the Extensions panel, search for “ZeroG Mobile Bridge” and click Install. The first time it starts, ZeroG shows a welcome message with a <b>Connect my iPhone</b> button that opens the QR code; any time after that, press Ctrl+Shift+P (Cmd+Shift+P on Mac), run “ZeroG: Generate Secure Connection” and click <b>Generate Secure Connection</b>. Then scan the QR code with the app. Full steps are on the <a href="/connect" style="color:var(--accent-2)">Connect page</a>. Questions? <a style="color:var(--accent-2)" href="mailto:hello@zerog-ai.com">hello@zerog-ai.com</a></p>
+    </details>
+
+    <details>
       <summary>My phone says OFFLINE — how do I fix it?</summary>
-      <p>Check three things: (1) Antigravity is open on your computer with the ZeroG panel running, (2) your computer is on and connected to the internet, and (3) you scanned the most recent QR code. If it's still offline, generate a fresh code in Antigravity and re-scan it from Settings → Pair new device.</p>
+      <p>Check three things: (1) Antigravity is open on your computer with the ZeroG Mobile Bridge extension installed, (2) your computer is on and connected to the internet, and (3) you scanned the most recent QR code. If it's still offline, generate a fresh code in Antigravity and re-scan it from Settings → Pair new device.</p>
     </details>
 
     <details>
@@ -196,22 +206,27 @@ details p { font-size: 15px; line-height: 1.7; color: var(--text-2); padding: 0 
 
     <details>
       <summary>Do I have to keep my computer on?</summary>
-      <p>Yes. Your agent runs on your PC, so your computer and Antigravity must be running for your phone to connect. If your PC sleeps or closes Antigravity, the phone will show offline until it's back.</p>
+      <p>Yes. Your agent runs on your computer, so your computer and Antigravity must be running for your phone to connect. If your PC sleeps or closes Antigravity, the phone will show offline until it's back.</p>
     </details>
 
     <details>
       <summary>How do I connect a different computer?</summary>
-      <p>Open the ZeroG panel on the new computer, generate its QR code, then on your phone go to Settings → Pair new device and scan it. Pro lets you pair more than one device.</p>
+      <p>Install ZeroG Mobile Bridge in Antigravity on the new computer and run “ZeroG: Generate Secure Connection” there. Then on your phone go to Settings → Pair new device and scan the new code.</p>
     </details>
 
     <details>
       <summary>How do I remove the ads?</summary>
-      <p>The free version shows ads. ZeroG Pro is $3.99 per month: it removes ads and unlocks unlimited paired devices. You can upgrade inside the app; it uses your Apple ID, and you can cancel anytime in your Apple ID settings.</p>
+      <p>ZeroG is free, with ads, and every feature is included: chat, approvals and the terminal view. ZeroG Pro is $3.99 per month and removes the ads. That is the only difference. You can upgrade inside the app with your Apple ID and cancel anytime in your Apple ID settings.</p>
     </details>
 
     <details>
       <summary>Which phones are supported?</summary>
-      <p>ZeroG works on iPhone today. As long as your computer is on with Antigravity running, you can connect from anywhere on Wi-Fi or cellular.</p>
+      <p>ZeroG works on iPhone (iOS 15.1 or newer).</p>
+    </details>
+
+    <details>
+      <summary>Does ZeroG work over cellular / 5G?</summary>
+      <p>Yes. As long as your computer is on with Antigravity running, you can connect from anywhere on Wi-Fi or cellular.</p>
     </details>
 
     <details>

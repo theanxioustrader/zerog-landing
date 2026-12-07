@@ -22,12 +22,12 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
   <script type="application/ld+json">
-  {"@context":"https://schema.org","@type":"Article","headline":"ZeroG vs. Open-Source Antigravity Remotes","description":"An honest, factual comparison of ZeroG against open-source projects that also bridge Google Antigravity to a phone.","image":"https://zerog-ai.com/assets/og-image.png","datePublished":"2026-08-02","dateModified":"2026-08-02","author":{"@type":"Organization","name":"ZeroG"},"publisher":{"@type":"Organization","name":"ZeroG","logo":{"@type":"ImageObject","url":"https://zerog-ai.com/assets/app-icon.png"}},"mainEntityOfPage":"https://zerog-ai.com/alternatives"}
+  {"@context":"https://schema.org","@type":"Article","headline":"ZeroG vs. Open-Source Antigravity Remotes","description":"An honest, factual comparison of ZeroG against open-source projects that also bridge Google Antigravity to a phone.","image":"https://zerog-ai.com/assets/og-image.png","datePublished":"2026-08-02","dateModified":"2026-12-07","author":{"@type":"Organization","name":"ZeroG"},"publisher":{"@type":"Organization","name":"ZeroG","logo":{"@type":"ImageObject","url":"https://zerog-ai.com/assets/app-icon.png"}},"mainEntityOfPage":"https://zerog-ai.com/alternatives"}
   </script>
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
   {"@type":"Question","name":"Are there free or open-source alternatives to ZeroG?","acceptedAnswer":{"@type":"Answer","text":"Yes. Several community, open-source projects mirror an Antigravity session to a phone browser over your local network. They're free and self-hosted, but typically require cloning a repository, running your own server or terminal commands, and setting up a tunnel yourself for access beyond your home Wi-Fi."}},
-  {"@type":"Question","name":"Is ZeroG open source?","acceptedAnswer":{"@type":"Answer","text":"No. ZeroG is a closed-source commercial app distributed through the App Store. It is free to use with ads and one paired device; ZeroG Pro ($3.99 per month) removes ads and adds unlimited paired devices."}},
+  {"@type":"Question","name":"Is ZeroG open source?","acceptedAnswer":{"@type":"Answer","text":"No. ZeroG is a closed-source commercial app distributed through the App Store. It is free to use with ads, with every feature included; ZeroG Pro ($3.99 per month) removes the ads."}},
   {"@type":"Question","name":"Which should I use, ZeroG or an open-source remote?","acceptedAnswer":{"@type":"Answer","text":"If you're comfortable running your own server, configuring a tunnel, and maintaining the setup yourself, an open-source remote can work well and costs nothing. If you want a setup that does not need a tunnel or a server to run yourself, ZeroG is built for that."}},
   {"@type":"Question","name":"Is ZeroG affiliated with Google or the Antigravity team?","acceptedAnswer":{"@type":"Answer","text":"No. ZeroG is an independent product and is not affiliated with, endorsed by, or sponsored by Antigravity or Google DeepMind."}}
   ]}
@@ -109,7 +109,7 @@ td strong,th strong{color:var(--text)}
 
   <article class="article">
     <div class="crumb"><a href="/">← ZeroG</a></div>
-    <div class="meta">COMPARISON · UPDATED AUGUST 2026</div>
+    <div class="meta">COMPARISON · UPDATED DECEMBER 2026</div>
     <h1>ZeroG vs. Open-Source Antigravity Remotes</h1>
 
     <p class="lede"><strong>Short answer:</strong> There are three kinds of options for following your Antigravity agent from a phone: Google's own browser-based Remote Control (<a href="https://antigravity.google/docs/remote-control">documentation</a>), dedicated companion apps like ZeroG, and community open-source projects that mirror your Antigravity session to a phone browser. They differ mainly in setup effort, cost, and how they reach you outside your home network.</p>
@@ -118,7 +118,7 @@ td strong,th strong{color:var(--text)}
     <p>Several community projects exist that bridge Antigravity to a mobile browser over your local network. They're free and self-hosted. Setting one up typically means cloning a repository, running a local server or terminal commands, and — if you want access away from your home Wi-Fi — arranging a tunnel (for example ngrok, Tailscale or a Cloudflare Tunnel). Some projects have made this easier than others: a few now set the tunnel up for you in one click, while others still expect you to configure it yourself. Feature sets vary from project to project and change as maintainers update them, so check each project's own repository for current capabilities before relying on one.</p>
 
     <h2>How ZeroG works</h2>
-    <p>ZeroG is a dedicated iPhone app built specifically for Antigravity. You install the ZeroG extension in Antigravity, pair your phone by scanning a QR code, and you're connected — no repository to clone, no server to run, no tunnel to configure. It connects over Wi-Fi or cellular through ZeroG's relay over HTTPS. Antigravity runs on your computer.</p>
+    <p>ZeroG is a dedicated iPhone app built specifically for Antigravity. You install the ZeroG Mobile Bridge extension from Antigravity's Extensions panel, pair your phone by scanning a QR code, and you're connected — no repository to clone, no server to run, no tunnel to configure. It connects over Wi-Fi or cellular through ZeroG's relay over HTTPS. Antigravity runs on your computer.</p>
 
     <h2>The named alternatives (checked August 2026)</h2>
     <p>These are the tools people actually compare ZeroG against. Every figure below was checked on 3 August 2026 against the Open VSX API, the App Store and each project's own page, except the Google row, checked on 28 October 2026 against Google's documentation, and the ZeroG row, which shows ZeroG's current details.</p>
@@ -128,7 +128,7 @@ td strong,th strong{color:var(--text)}
           <tr><th>Tool</th><th>What it is</th><th>Runs on</th><th>How it reaches your desktop</th><th>Cost</th></tr>
         </thead>
         <tbody>
-          <tr><td><strong class="col-zerog">ZeroG</strong></td><td>Native iPhone app + Antigravity extension</td><td>iPhone (iOS 15.1+); Windows or macOS desktop</td><td>Scan a QR code once, then ZeroG's relay over HTTPS — Wi-Fi or cellular, nothing to configure</td><td>Free (ad-supported); Pro $3.99/mo</td></tr>
+          <tr><td><strong class="col-zerog">ZeroG</strong></td><td>Native iPhone app + Antigravity extension</td><td>iPhone (iOS 15.1+); the computer where Antigravity runs</td><td>Scan a QR code once, then ZeroG's relay over HTTPS — Wi-Fi or cellular, nothing to configure</td><td>Free (ad-supported); Pro $3.99/mo</td></tr>
           <tr><td><strong>Google Antigravity Remote Control</strong></td><td>Browser dashboard built into Antigravity, documented for the Antigravity App and CLI</td><td>Any web browser; sign in with the same Google account</td><td>Turn on Enable Remote Control in the Antigravity App (Settings &gt; Application), or /remote-control in the CLI; the computer must stay on and online</td><td>See <a href="https://antigravity.google/docs/remote-control">Google's documentation</a></td></tr>
           <tr><td><strong>Antigravity Remote Control</strong> (hasugoii)</td><td>Extension you drive from your phone's browser</td><td>Any phone with a browser</td><td>One-click Cloudflare tunnel + QR code</td><td>Free · 61,262 installs on Open VSX</td></tr>
           <tr><td><strong>AG Remote</strong></td><td>Native iPhone app + desktop host app</td><td>iPhone; <strong>macOS host only</strong></td><td>QR pairing, outbound-only connection</td><td>$49 early-adopter lifetime ($99 regular)</td></tr>
@@ -138,7 +138,7 @@ td strong,th strong{color:var(--text)}
       </table>
     </div>
     <div class="callout">
-      <b>Where ZeroG is genuinely different:</b> ZeroG supports iPhones back to iOS 15.1, where the native iPhone app "Mobile IDE for Antigravity AI" requires iOS 18.6.
+      <b>Where ZeroG is genuinely different:</b> ZeroG supports iPhones back to iOS 15.1, whereas the native iPhone app "Mobile IDE for Antigravity AI" requires iOS 18.6.
       <br><br>
       <b>Where it isn't:</b> ZeroG is closed source — AntigravityMobile is MIT-licensed, and if you want to audit exactly what runs on your machine, that matters. ZeroG is also not the most-installed option: hasugoii's browser-based remote has far more installs today, and its Cloudflare tunnel is now one click, so "tunnels are hard to set up" is no longer a fair criticism of it.
     </div>
@@ -153,7 +153,7 @@ td strong,th strong{color:var(--text)}
           <tr><td><strong>Setup</strong></td><td>Install app + extension, scan a QR code</td><td>Clone a repo, run a server/terminal commands; setup time varies by project</td></tr>
           <tr><td><strong>Access away from home Wi-Fi</strong></td><td>Built in — works over cellular out of the box</td><td>Goes through a tunnel — one click on some projects, manual setup on others</td></tr>
           <tr><td><strong>Maintenance</strong></td><td>Updated and maintained as an App Store app</td><td>You maintain the install; depends on the project staying active</td></tr>
-          <tr><td><strong>Cost</strong></td><td>Free (ad-supported); Pro is $3.99/mo, no ads, unlimited paired devices</td><td>Free, self-hosted</td></tr>
+          <tr><td><strong>Cost</strong></td><td>Free (ad-supported, all features); Pro is $3.99/mo and removes the ads</td><td>Free, self-hosted</td></tr>
           <tr><td><strong>Support</strong></td><td>Email support, App Store reviews</td><td>Whatever the project's maintainers and community provide</td></tr>
           <tr><td><strong>Where code/AI runs</strong></td><td>On your own machine; ZeroG only relays messages</td><td>On your own machine, same principle — verify per project</td></tr>
         </tbody>
@@ -180,7 +180,7 @@ td strong,th strong{color:var(--text)}
       </details>
       <details>
         <summary>Is ZeroG open source?</summary>
-        <p>No. ZeroG is a closed-source commercial app distributed through the App Store. It is free to use with ads and one paired device; ZeroG Pro ($3.99 per month) removes ads and adds unlimited paired devices.</p>
+        <p>No. ZeroG is a closed-source commercial app distributed through the App Store. It is free to use with ads, with every feature included; ZeroG Pro ($3.99 per month) removes the ads.</p>
       </details>
       <details>
         <summary>Which should I use, ZeroG or an open-source remote?</summary>
@@ -210,6 +210,7 @@ td strong,th strong{color:var(--text)}
         <a href="/blog/">Guides</a>
         <a href="/privacy">Privacy</a>
         <a href="/terms">Terms</a>
+        <a href="/contact">Contact</a>
       </div>
     </div>
     <p class="disc">ZeroG is an independent product and is not affiliated with, endorsed by, or sponsored by Antigravity or Google DeepMind.</p>

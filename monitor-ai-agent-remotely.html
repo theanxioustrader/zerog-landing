@@ -22,10 +22,10 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
   <script type="application/ld+json">
-  {"@context":"https://schema.org","@type":"Article","headline":"How to Monitor a Long-Running AI Coding Agent Remotely (2026)","description":"How to watch a long-running AI coding agent from your phone, what to monitor, and how to set it up for Google Antigravity.","image":"https://zerog-ai.com/assets/og-image.png","datePublished":"2026-08-05","dateModified":"2026-08-05","author":{"@type":"Organization","name":"ZeroG"},"publisher":{"@type":"Organization","name":"ZeroG","logo":{"@type":"ImageObject","url":"https://zerog-ai.com/assets/app-icon.png"}},"mainEntityOfPage":"https://zerog-ai.com/monitor-ai-agent-remotely"}
+  {"@context":"https://schema.org","@type":"Article","headline":"How to Monitor a Long-Running AI Coding Agent Remotely (2026)","description":"How to watch a long-running AI coding agent from your phone, what to monitor, and how to set it up for Google Antigravity.","image":"https://zerog-ai.com/assets/og-image.png","datePublished":"2026-08-05","dateModified":"2026-12-07","author":{"@type":"Organization","name":"ZeroG"},"publisher":{"@type":"Organization","name":"ZeroG","logo":{"@type":"ImageObject","url":"https://zerog-ai.com/assets/app-icon.png"}},"mainEntityOfPage":"https://zerog-ai.com/monitor-ai-agent-remotely"}
   </script>
   <script type="application/ld+json">
-  {"@context":"https://schema.org","@type":"SoftwareApplication","name":"ZeroG: Remote for Antigravity","alternateName":"ZeroG","applicationCategory":"DeveloperApplication","operatingSystem":"iOS 15.1+","description":"ZeroG is the mobile companion for the Google Antigravity AI IDE. It requires the desktop Antigravity IDE to be running — ZeroG does not work standalone. Send commands, run terminal commands, and watch your AI agent's responses stream live from your phone.","url":"https://zerog-ai.com/","downloadUrl":"https://apps.apple.com/us/app/id6763589468","image":"https://zerog-ai.com/assets/og-image.png","offers":[{"@type":"Offer","name":"Free","price":"0","priceCurrency":"USD","description":"Ad-supported."},{"@type":"Offer","name":"Pro","price":"3.99","priceCurrency":"USD","description":"No ads, unlimited paired devices."}],"publisher":{"@type":"Organization","name":"ZeroG"}}
+  {"@context":"https://schema.org","@type":"SoftwareApplication","name":"ZeroG: Remote for Antigravity","alternateName":"ZeroG","applicationCategory":"DeveloperApplication","operatingSystem":"iOS 15.1+","description":"ZeroG is the mobile companion for the Google Antigravity AI IDE. It requires the desktop Antigravity IDE to be running — ZeroG does not work standalone. Chat with your agent, approve or reject its actions, and use the terminal view from your phone.","url":"https://zerog-ai.com/","downloadUrl":"https://apps.apple.com/us/app/id6763589468","image":"https://zerog-ai.com/assets/og-image.png","offers":[{"@type":"Offer","name":"Free","price":"0","priceCurrency":"USD","description":"All features, supported by ads."},{"@type":"Offer","name":"Pro","price":"3.99","priceCurrency":"USD","description":"Removes ads. Same features as Free."}],"publisher":{"@type":"Organization","name":"ZeroG"}}
   </script>
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
@@ -103,7 +103,7 @@ body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--text);-webk
 
   <article class="article">
     <div class="crumb"><a href="/">← ZeroG</a></div>
-    <div class="meta">GUIDE · UPDATED AUGUST 2026</div>
+    <div class="meta">GUIDE · UPDATED DECEMBER 2026</div>
     <h1>How to Monitor a Long-Running AI Coding Agent Remotely</h1>
 
     <p class="lede"><strong>Short answer:</strong> connect a second device to the machine the agent runs on. You can remote-desktop or SSH into your computer, or — much lighter — use a purpose-built companion app that streams the agent's chat and terminal output to your phone. For the Google Antigravity IDE, that companion is ZeroG: it pairs your iPhone to your running desktop session and streams everything live, so you can check in from anywhere and step in the moment the agent needs you.</p>
@@ -136,8 +136,17 @@ body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--text);-webk
     <ul>
       <li><strong>Chat view:</strong> the agent's messages stream in as they're generated; you reply from the phone and the reply lands in Antigravity's chat on your desktop.</li>
       <li><strong>Live terminal:</strong> stdout, stderr, and exit codes stream line by line, so a red test run is visible from the couch, the train, or the school pickup line.</li>
+      <li><strong>Approvals:</strong> when the agent asks for permission, Approve / Deny buttons appear on your phone (approving terminal commands needs a one-time restart of Antigravity — <a href="/approve-ai-agent-actions-remotely#setup">details</a>).</li>
       <li><strong>Mission Control:</strong> a status dashboard showing your agent, recent commands, and relay connection at a glance.</li>
     </ul>
+    <h3>Setting it up</h3>
+    <ol>
+      <li><strong>Get the app.</strong> Install <a href="https://apps.apple.com/us/app/zerog-remote-for-antigravity/id6763589468" target="_blank" rel="noopener">ZeroG: Remote for Antigravity</a> from the App Store on your iPhone (iOS 15.1 or newer). It's free.</li>
+      <li><strong>Add the extension.</strong> In Antigravity on your computer, open the Extensions panel, search <em>ZeroG Mobile Bridge</em> and click <em>Install</em>.</li>
+      <li><strong>Open the QR code.</strong> The first time ZeroG starts, click <em>Connect my iPhone</em> in its welcome message. Any time after that, press Ctrl+Shift+P (Cmd+Shift+P on Mac), run <em>ZeroG: Generate Secure Connection</em> and click <em>Generate Secure Connection</em>.</li>
+      <li><strong>Scan it.</strong> Open the ZeroG app on your iPhone and scan the code. The ZeroG icon at the bottom of Antigravity turns green when you're connected.</li>
+    </ol>
+    <p>The <a href="/connect">setup page</a> has the same steps, a video and the FAQ.</p>
     <p>One thing to be clear about: ZeroG is a <strong>companion that connects to the Google Antigravity IDE</strong> — it doesn't run the agent itself. Your computer stays on with Antigravity open, Antigravity runs on your computer, and your phone and computer connect through ZeroG's relay over HTTPS.</p>
 
     <h2>Monitoring habits that work</h2>
@@ -195,6 +204,7 @@ body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--text);-webk
         <a href="/alternatives">Alternatives</a>
         <a href="/privacy">Privacy</a>
         <a href="/terms">Terms</a>
+        <a href="/contact">Contact</a>
       </div>
     </div>
     <p class="disc">ZeroG is an independent product and is not affiliated with, endorsed by, or sponsored by Antigravity or Google DeepMind.</p>
