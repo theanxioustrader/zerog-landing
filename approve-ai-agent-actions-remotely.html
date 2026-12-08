@@ -34,7 +34,7 @@
   {"@type":"Question","name":"Can I approve Antigravity agent actions from my phone?","acceptedAnswer":{"@type":"Answer","text":"Yes. ZeroG connects to your running desktop Antigravity session, streams the agent's questions to your iPhone the moment they're asked, and sends your answer back into Antigravity's chat — over Wi-Fi or cellular, from anywhere."}},
   {"@type":"Question","name":"Can I also stop an agent remotely, not just approve it?","acceptedAnswer":{"@type":"Answer","text":"Yes. Because your messages land in the live session, you can tell the agent to stop, change direction, or skip a step, and you can run terminal commands on your computer from the phone — the same control you'd have at the keyboard."}},
   {"@type":"Question","name":"How does remote approval work?","acceptedAnswer":{"@type":"Answer","text":"When the agent asks for permission, you get the prompt on your phone. Approve or reject it with a button, or by sending the word approve or reject in chat. Your phone and your computer connect through ZeroG's relay over HTTPS."}},
-  {"@type":"Question","name":"Why aren't approval requests showing on my phone?","acceptedAnswer":{"@type":"Answer","text":"Chat and approvals work in different ways, so chat can work while approvals stay silent. First, update the ZeroG Mobile Bridge extension to the latest version: older versions could miss approval requests without telling you. Second, approving terminal commands needs a one-time setup on your computer: restart Antigravity once when ZeroG asks. If ZeroG still can't see approval requests, the Antigravity status bar and your phone say so."}}
+  {"@type":"Question","name":"Why aren't approval requests showing on my phone?","acceptedAnswer":{"@type":"Answer","text":"Chat and approvals work in different ways, so chat can work while approvals stay silent. First, update the ZeroG Mobile Bridge extension to the latest version: older versions could miss approval requests without telling you. If ZeroG still can't see approval requests, the Antigravity status bar and your phone say so."}}
   ]}
   </script>
   <style>
@@ -121,7 +121,7 @@ body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--text);-webk
 
     <div class="update-box">
       <strong>📣 December 2026 update — one-tap approvals are live.</strong><br>
-      When your Antigravity agent asks <em>“Allow running this command?”</em>, ZeroG puts real <strong>Approve / Deny buttons on your phone</strong> — no typing needed. There is a <strong>one-time setup on your computer</strong>: keep the extension up to date, and restart Antigravity once when ZeroG asks you to. If approval requests never reached your phone while chat worked, you were probably on an older version of the extension. Update it and follow the <a href="#setup">one-time setup below</a>.
+      When your Antigravity agent asks <em>“Allow running this command?”</em>, ZeroG puts real <strong>Approve / Deny buttons on your phone</strong> — no typing needed. Nothing to set up: just keep the extension up to date. If approval requests never reached your phone while chat worked, you were probably on an older version of the extension. Update it as shown <a href="#setup">below</a>.
     </div>
 
     <h2>Why agents stop and wait for you</h2>
@@ -158,8 +158,8 @@ body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--text);-webk
       </figure>
     </div>
 
-    <h2 id="setup">Turn on one-tap approvals — one-time setup</h2>
-    <p>Chat, file approvals and notifications work the moment you pair. <strong>Approving terminal commands from your phone needs a one-time setup on your computer</strong>: ZeroG has to switch on one Antigravity setting, and Antigravity only picks it up after a restart. The extension does the work; you just restart once.</p>
+    <h2 id="setup">One-tap approvals: keep ZeroG up to date</h2>
+    <p>Chat, approvals (including terminal commands) and notifications work the moment you pair. <strong>Just keep the extension up to date.</strong></p>
     <ol>
       <li><strong>Use the latest ZeroG Mobile Bridge extension</strong> in Antigravity (Extensions panel → ZeroG Mobile Bridge → Update, if an update is offered).</li>
       <li><strong>Glance at the status bar</strong> (the bar at the bottom of the Antigravity window). If ZeroG can't see approval requests, it says so there and on your phone.</li>
@@ -209,7 +209,7 @@ body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--text);-webk
       </details>
       <details>
         <summary>Why aren't approval requests showing on my phone?</summary>
-        <p>Chat and approvals work in different ways, so chat can work while approvals stay silent. First, update the ZeroG Mobile Bridge extension to the latest version: older versions could miss approval requests without telling you. Second, approving terminal commands needs a one-time setup on your computer: restart Antigravity once when ZeroG asks. If ZeroG still can't see approval requests, the Antigravity status bar and your phone say so.</p>
+        <p>Chat and approvals work in different ways, so chat can work while approvals stay silent. First, update the ZeroG Mobile Bridge extension to the latest version: older versions could miss approval requests without telling you. If ZeroG still can't see approval requests, the Antigravity status bar and your phone say so.</p>
       </details>
     </div>
 
